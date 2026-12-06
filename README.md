@@ -9,20 +9,27 @@ HellForge 0.5.0
 Bingus Shared Loader
 
 Press F6 on the Super Destroyer to open the EXOLab menu and build your loadouts.
-Save and Load multiple loadout profiles in the management menu.
-Pressing Deploy updates your currently active profile with your selection and closes the menu.
-Escape can close the menu without updating.
+- Save and Load multiple loadout profiles in the management menu.
+- Pressing Deploy updates your currently active profile with your selection and closes the menu.
+- Escape can close the menu without updating.
 
 Most keybindings are editable in the Bingus bindings menu.
 Default controls are:
-Left Shift - Sprint
-Space - Jump Jets (Pressing and holding Space on its own fires the jets for vertical lift. Pressing Space along with any directional keys fires the jets for thrust dashing. Holding Space after any launch turns off the descent thrusters for faster falling if needed.)
+
+- Left Shift - Sprint
+  
+- Space - Jump Jets (Pressing and holding Space on its own fires the jets for vertical lift. Pressing Space along with any directional keys fires the jets for thrust dashing. Holding Space after any launch turns off the descent thrusters for faster falling if needed.)
 Scroll Wheel - Camera distance in third-person view and Zoom control in Optics View.
-B - Optics View
-H - Horn
-G - Support Utility
-T - Auxiliary Utility
-R - Reload
+
+- B - Optics View
+  
+- H - Horn
+  
+- G - Support Utility
+  
+- T - Auxiliary Utility
+  
+- R - Reload
 
 
 
