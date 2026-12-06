@@ -37,6 +37,8 @@ Scroll Wheel - Camera distance in third-person view and Zoom control in Optics V
 
 Known Issues and Things to be aware of:
 
+- Multiplayer is more unstable than solo. Most features work in solo without issues.
+
 - Due to a limit in the HellForge SDK, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
 
   - As such, I've had to temporarily disable the Patriot Frame and implement a Frame limit per type to make a pool of sorts: 4 Scouts and 2 Assault are available, allowing for any combination thereof in a team, with the only limit being a max of 2 Assault Frame loadouts deployed into a mission at one time. 
@@ -46,6 +48,8 @@ Known Issues and Things to be aware of:
 - - Working on a fix. For now, you can either press F8 to open the HellForge editor, click inside the menu, and then close the editor, or Alt+Tab out and back into the game.
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
+
+- The Tesla Cannon may cause a crash on boarding an Exo with it equipped. Additionally, it's firing function has been disabled to try and find the cause of the crashing.
 
 - The Repair and Resupply stratagem is a heavy work in progress and is nowhere near being complete.
 
