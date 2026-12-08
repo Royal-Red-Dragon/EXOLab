@@ -6,8 +6,8 @@ Morgunson Arsenel presents the next step in dispensing democracy with their pate
 With a diverse selection of components, weapons, and even Exos, Helldivers can tune their fighting walkers for their preferred style of combat and deliver MAXIMUM LIBERATION!
 
 **REQUIREMENTS:**
-HellForge 0.5.0
-Bingus Shared Loader
+- HellForge 0.5.0
+- Bingus Shared Loader
 
 ----
 
