@@ -1,19 +1,26 @@
 # EXOLab
-EXOLab, Expert EXO Engineering. An overhaul of the Exos in Helldivers 2, allowing full customization and more.
+**EXOLab, Expert EXO Engineering.** 
+An overhaul of the Exos in Helldivers 2, allowing full customization and more.
 
 Morgunson Arsenel presents the next step in dispensing democracy with their patented exosuits: Modularity! 
 With a diverse selection of components, weapons, and even Exos, Helldivers can tune their fighting walkers for their preferred style of combat and deliver MAXIMUM LIBERATION!
 
-REQUIREMENTS:
-- HellForge 0.5.0
-- Bingus Shared Loader
+**REQUIREMENTS:**
+HellForge 0.5.0
+Bingus Shared Loader
 
-Press F6 on the Super Destroyer to open the EXOLab menu and build your loadouts.
+----
+
+**IMPORTANT: Currently, any mods that add their own Exosuits are incompatible with EXOLab. See *Known Issues* for more info.**
+
+----
+
+Press **F6** on the Super Destroyer to open the EXOLab menu and build your loadouts.
 - Save and Load multiple loadout profiles in the management menu.
 - Pressing Deploy updates your currently active profile with your selection and closes the menu.
 - Escape can close the menu without updating.
 
-Most keybindings are editable in the Bingus bindings menu.
+Most keybindings are editable via the Vanilla Plus Megapack - Mod Bindings Menu.
 Default controls are:
 
 - Left Shift - Sprint
@@ -32,33 +39,56 @@ Default controls are:
   
 - R - Reload
 
+**In the event that your Health HUD map-hiding function gets desynced due to pressing Tab and is invisible, pressing Escape with your map closed should fix it.**
+
+
+----
+
+**CHANGE LOG:**
+
+- v0.14.126: **Performance and Bug Fixes**
+	- Increased performance. Should be fewer frame drops now. *Fingers crossed.*
+	- Improved multiplayer stability.
+	- Assault Frame chin gun is now properly synced between Hosts and Clients. Custom model coming in a later update.
+	- Reduced the harshness and volume of the locking sound effects. A full rework of the sound system is coming soon to make it less annoying.
+	- Mid-mission joining should now properly populate the stratagem slots for the joining clients.
+	- Jump Jets now properly play their audio for others to hear.
+	- Shifted the Scout Frame's Optics View up a bit to reduce the clipping a bit more. I'll be doing more adjustments in the future to try and eliminate the clipping fully.
+	- Added the first version of the Albatross Heavy Dropship, a large and heavily armed transport craft specifically for delivering EXOLab mechs!
+
+- v0.14.104: **Initial Testing Release**
+
 
 ----
 
 
-Known Issues and Things to be aware of:
+**KNOWN ISSUES:**
 
 - Multiplayer is more unstable than solo. Most features work in solo without issues.
 
-- Due to a limit in the HellForge SDK, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
+- **CRITICAL** - Due to a limit in the HellForge SDK, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
 
   - As such, I've had to temporarily disable the Patriot Frame and implement a Frame limit per type to make a pool of sorts: 4 Scouts and 2 Assault are available, allowing for any combination thereof in a team, with the only limit being a max of 2 Assault Frame loadouts deployed into a mission at one time. 
   - Unfortunately, this will be the case until this table function is expanded in Hellforge or there's some way to bypass it. (Or I find out I'm just completely missing how to fix it, which is quite likely)
+  - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until the HellForge SDK is expanded to allow for this to be fixed.**
 
 - The game doesn't recapture the mouse after launching into a mission.
-- - Working on a fix. For now, you can either press F8 to open the HellForge editor, click inside the menu, and then close the editor, or Alt+Tab out and back into the game.
+  - Working on a fix. For now, you can either press F8 to open the HellForge editor, click inside the menu, and then close the editor, or Alt+Tab out and back into the game.
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
 
-- The Tesla Cannon may cause a crash on boarding an Exo with it equipped. Additionally, it's firing function has been disabled to try and find the cause of the crashing.
+- The Tesla Cannon causes a crash on boarding an Exo with it equipped. Additionally, its firing function has been disabled to try and find the cause of the crashing.
 
 - The Repair and Resupply stratagem is a heavy work in progress and is nowhere near being complete.
 
 - The right-arm variant of the ballistic Shield currently has no attack of its own and could crash if you try to attack with it.
 
-- Currently, when you join a game in progress, neither the dynamic icons nor the text updates in the stratagem menu to reflect what everyone has equipped.
+- **NEW** - Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
 
-- The Assault's chin gun firing effects and projectile are currently not visible or audible to anyone except the pilot of the Assault Frame firing it.
+- **NEW** - Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo. 
+  - For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.
+  
+- **NEW** - The Ammunition Micro-Foundry has been temporarily disabled. Since the ammunition economy of EXOLab has changed a lot since I created it, the Foundry needs a rework and it was causing a lot of issues with things like the Reserve Magazines. It will return in the future after it's been properly reworked.
 
 - Some utilities, passives, and other equipment might not interact or affect each other, the Frame, or weapons as they should. Keep an eye out and let me know.
 
