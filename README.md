@@ -54,7 +54,7 @@ Default controls are:
 	- Isolated as much of EXOLab's content from the vanilla content as possible to reduce the chance of problems from other mods that modify the vanilla data.
 	- Added a delayed check that triggers one second after entering any EXOLab mech to make sure that all of the systems properly activate.
 	- In the event of a Prometheus reactor meltdown, the mech that caused the overheat detonation will be destroyed regardless of its current health.
-	- Reduced the rate of fire of the Albatross guns from 1600 to 1000.
+	- Reduced the rate of fire of the Albatross' guns from 1600 to 1000.
 
 - v0.14.126: **Performance and Bug Fixes**
 	- Increased performance. Should be fewer frame drops now. *Fingers crossed.*
