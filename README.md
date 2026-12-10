@@ -47,14 +47,14 @@ Default controls are:
 **CHANGE LOG:**
 
 - v0.14.158: **Asset Isolation and More Bug Fixes**
+	- Added EXOLab's first piece of personal equipment, the R/LAS-22 Mender. Based on the LAS-7 Dagger, the Mender is a short-range laser repair tool that repairs friendly vehicles for 3% of their max health per second, and while it deals 0 damage, it is still able to set enemies on fire if needed.
+	- Updated the Ballista's targeting system. Now, the weapons remain on standby until their respective fire button is held down, which activates their searching systems, and upon acquiring a target, releasing the button will launch the missile. Additionally, each weapon arm has been given its own independent targeting system, allowing the pilot to fire at two separate targets, if needed.
 	- Added a registration failure message that will alert you if EXOLab was unable to register any of its mechs or weapons due to a conflict with another mod.
 	- Streamlined and standardized all EXOLab diagnostics, and added additional diagnostics for any network and game stability problems.
 	- Isolated as much of EXOLab's content from the vanilla content as possible to reduce the chance of problems from other mods that modify the vanilla data.
 	- Added a delayed check that triggers one second after entering any EXOLab mech to make sure that all of the systems properly activate.
 	- In the event of a Prometheus reactor meltdown, the mech that caused the overheat detonation will be destroyed regardless of its current health.
 	- Reduced the rate of fire of the Albatross guns from 1600 to 1000.
-	- Updated the Ballista's targeting system. Now, the weapons remain on standby until their respective fire button is held down, which activates their searching systems, and upon acquiring a target, releasing the button will launch the missile. Additionally, each weapon arm has been given its own independent targeting system, allowing the pilot to fire at two separate targets, if needed.
-	- Added EXOLab's first piece of personal equipment, the R/LAS-22 Mender. Based on the LAS-7 Dagger, the Mender is a short-range laser repair tool that repairs friendly vehicles for 3% of their max health per second, and while it deals 0 damage, it is still able to set enemies on fire if needed.
 
 - v0.14.126: **Performance and Bug Fixes**
 	- Increased performance. Should be fewer frame drops now. *Fingers crossed.*
