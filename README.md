@@ -16,7 +16,7 @@ With a diverse selection of components, weapons, and even Exos, Helldivers can t
 ----
 
 Press **F6** on the Super Destroyer to open the EXOLab menu and build your loadouts.
-- Save and Load multiple loadout profiles in the management menu.
+- Save and load multiple loadout profiles in the management menu.
 - Pressing Deploy updates your currently active profile with your selection and closes the menu.
 - Escape can close the menu without updating.
 
@@ -39,12 +39,22 @@ Default controls are:
   
 - R - Reload
 
-**In the event that your Health HUD map-hiding function gets desynced due to pressing Tab and is invisible, pressing Escape with your map closed should fix it.**
+**If your Health HUD map-hiding function gets desynced due to pressing Tab and is invisible, pressing Escape with your map closed should fix it.**
 
 
 ----
 
 **CHANGE LOG:**
+
+- v0.14.158: **Asset Isolation and More Bug Fixes**
+	- Added a registration failure message that will alert you if EXOLab was unable to register any of its mechs or weapons due to a conflict with another mod.
+	- Streamlined and standardized all EXOLab diagnostics, and added additional diagnostics for any network and game stability problems.
+	- Isolated as much of EXOLab's content from the vanilla content as possible to reduce the chance of problems from other mods that modify the vanilla data.
+	- Added a delayed check that triggers one second after entering any EXOLab mech to make sure that all of the systems properly activate.
+	- In the event of a Prometheus reactor meltdown, the mech that caused the overheat detonation will be destroyed regardless of its current health.
+	- Reduced the rate of fire of the Albatross guns from 1600 to 1000.
+	- Updated the Ballista's targeting system. Now, the weapons remain on standby until their respective fire button is held down, which activates their searching systems, and upon acquiring a target, releasing the button will launch the missile. Additionally, each weapon arm has been given its own independent targeting system, allowing the pilot to fire at two separate targets, if needed.
+	- Added EXOLab's first piece of personal equipment, the R/LAS-22 Mender. Based on the LAS-7 Dagger, the Mender is a short-range laser repair tool that repairs friendly vehicles for 3% of their max health per second, and while it deals 0 damage, it is still able to set enemies on fire if needed.
 
 - v0.14.126: **Performance and Bug Fixes**
 	- Increased performance. Should be fewer frame drops now. *Fingers crossed.*
@@ -77,18 +87,21 @@ Default controls are:
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
 
-- The Tesla Cannon causes a crash on boarding an Exo with it equipped. Additionally, its firing function has been disabled to try and find the cause of the crashing.
+- **UPDATE** The Tesla Cannons have been hidden for now while I continue to work on the cause of their crash.
 
 - The Repair and Resupply stratagem is a heavy work in progress and is nowhere near being complete.
 
 - The right-arm variant of the ballistic Shield currently has no attack of its own and could crash if you try to attack with it.
 
-- **NEW** - Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
+- **NEW** Firing the HE-HOW 120 Howitzer from a Scout frame causes self-damage to the exo.
 
-- **NEW** - Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo. 
-  - For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.
+- Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
+  - Until I can manage to fix it, if you keep running into the issue, try temporarily disabling the game's quick ads option in the menu.
+
+- **FIX IMPLEMENTED** ~~Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo.~~
+  - ~~For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.~~
   
-- **NEW** - The Ammunition Micro-Foundry has been temporarily disabled. Since the ammunition economy of EXOLab has changed a lot since I created it, the Foundry needs a rework and it was causing a lot of issues with things like the Reserve Magazines. It will return in the future after it's been properly reworked.
+- The Ammunition Micro-Foundry has been temporarily disabled. Since the ammunition economy of EXOLab has changed a lot since I created it, the Foundry needs a rework, and it was causing a lot of issues with things like the Reserve Magazines. It will return in the future after it's been properly reworked.
 
 - Some utilities, passives, and other equipment might not interact or affect each other, the Frame, or weapons as they should. Keep an eye out and let me know.
 
@@ -96,5 +109,4 @@ Default controls are:
 
 
 
-In all cases of bugs, please feel free to reach out to me with what's wrong and provide me with the log file "mod-somethinglurks.mech-lab.log" from the session in question.
-For crashes and such, a zip of the full session logs would be very helpful.
+**In all cases of bugs, please feel free to reach out to me with what's wrong and provide me with the log file "mod-somethinglurks.mech-lab.log" from the session in question. For crashes and such, a zip of the full session logs would be very helpful.**
