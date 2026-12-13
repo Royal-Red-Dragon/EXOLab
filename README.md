@@ -2,7 +2,7 @@
 **EXOLab, Expert EXO Engineering.** 
 An overhaul of the Exos in Helldivers 2, allowing full customization and more.
 
-Morgunson Arsenel presents the next step in dispensing democracy with their patented exosuits: Modularity! 
+Morgunson Arsenal presents the next step in dispensing democracy with their patented exosuits: Modularity! 
 With a diverse selection of components, weapons, and even Exos, Helldivers can tune their fighting walkers for their preferred style of combat and deliver MAXIMUM LIBERATION!
 
 **REQUIREMENTS:**
@@ -46,6 +46,28 @@ Default controls are:
 
 **CHANGE LOG:**
 
+- v0.14.195: **Terminals, Plasmas, Resupplies, and Climates**
+	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound as default. (Though if you manually bound it previously, it should still retain that)
+	- Added EXOLab's first plasma weapon, the H/PLAS-919 Phased Plasma Repeaters! Plasma weapons are built around having a very small, non-resupply-able magazine that slowly refills itself using the mech's fuel reserves when not firing.
+	- Added a fully reworked vehicle resupply system that's hopefully engaging and encourages teamwork alongside the Mender sidearm, giving those who like to be support a more active role in vehicle operations. 
+		- With the new Vehicle Resupply Pod stratagem, you can call down a pod that contains two Vehicle Resupply Crates. 
+		- These crates can be picked up and carried to the rear of the mech or vehicle you're wanting to resupply, where a prompt will appear to show you the current ammunition of the vehicle. 
+		- Just hold RMB, and after a few seconds the crate will be consumed to resupply 25% of that vehicle's ammunition in every gun/utility. The Gunner FRV gets fully reloaded with just one crate.
+	- Integrated the EXOLab Heat system with the game's Extreme Cold and Extreme Heat planetary modifiers. 
+		- Cold planets reduce maximum heat capacity (-25%), but cooling starts almost instantly with increased speed (0.10s delay, +30% speed). 
+		- Hot planets have a larger maximum heat capacity (+30%), but with much slower cooling (-30%).
+	- Added new Passives:
+		- "Environmental Insulation" - Halves the negative effects Climate has on the heat system while keeping all of the positives.
+		- "Motivator Fuel Conversion" - Converts an exo's sprint system to consume fuel instead of generating heat to operate.
+	- Added new Utilities: 
+		- "Perimeter Burn" - Support Utility - Fires 4 incendiary canisters in a fan spread 12m in front of the exo, laying down large pools of flame. (BUG - Fire Pools only appear on the Host's side. Top priority to fix.)
+		- "Huntsman Radar Array" - Auxiliary Utility - Gives equipped guided missiles +75% Lock-on Range and increased lock-on speed.
+	- Reworked the Super Destroyer Guidance Uplink: It still allows guided weapons to lock on to targets behind obstacles like terrain, but it also now displays the name of the target and its current health, allowing for better target selection especially when your target is obscured.
+	- Enhanced the Registration Failure alert with more info to help you track down a conflicting mod easier.
+	- Fixed both M-103 Auto-turret Utilities so they should both properly appear now on both Frames, even if equipped to both shoulders.
+	- Tentatively fixed exos damaging themselves when firing the howitzers.
+	- Increased the Scout Frame's base armor a bit after a test made me discover that stepping on a fire hydrant immediately destroyed a full-health Scout. Will adjust further as needed.
+
 - v0.14.158: **Asset Isolation and More Bug Fixes**
 	- Added EXOLab's first piece of personal equipment, the R/LAS-22 Mender. Based on the LAS-7 Dagger, the Mender is a short-range laser repair tool that repairs friendly vehicles for 3% of their max health per second, and while it deals 0 damage, it is still able to set enemies on fire if needed.
 	- Updated the Ballista's targeting system. Now, the weapons remain on standby until their respective fire button is held down, which activates their searching systems, and upon acquiring a target, releasing the button will launch the missile. Additionally, each weapon arm has been given its own independent targeting system, allowing the pilot to fire at two separate targets, if needed.
@@ -82,26 +104,24 @@ Default controls are:
   - Unfortunately, this will be the case until this table function is expanded in Hellforge or there's some way to bypass it. (Or I find out I'm just completely missing how to fix it, which is quite likely)
   - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until the HellForge SDK is expanded to allow for this to be fixed.**
 
-- The game doesn't recapture the mouse after launching into a mission.
+- **TENTATIVE FIX IMPLEMENTED** The game doesn't recapture the mouse after launching into a mission.
   - Working on a fix. For now, you can either press F8 to open the HellForge editor, click inside the menu, and then close the editor, or Alt+Tab out and back into the game.
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
 
-- **UPDATE** The Tesla Cannons have been hidden for now while I continue to work on the cause of their crash.
+- The Tesla Cannons have been hidden for now while I continue to work on the cause of their crash.
 
-- The Repair and Resupply stratagem is a heavy work in progress and is nowhere near being complete.
+- **UPDATED** The Repair and Resupply stratagem has been replaced by the Mender and the Vehicle Resupply Pod.
 
 - The right-arm variant of the ballistic Shield currently has no attack of its own and could crash if you try to attack with it.
 
-- **NEW** Firing the HE-HOW 120 Howitzer from a Scout frame causes self-damage to the exo.
+- **FIX IMPLEMENTED** Firing the HE-HOW 120 Howitzer causes self-damage to the exo.
 
 - Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
   - Until I can manage to fix it, if you keep running into the issue, try temporarily disabling the game's quick ads option in the menu.
 
 - **FIX IMPLEMENTED** ~~Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo.~~
   - ~~For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.~~
-  
-- The Ammunition Micro-Foundry has been temporarily disabled. Since the ammunition economy of EXOLab has changed a lot since I created it, the Foundry needs a rework, and it was causing a lot of issues with things like the Reserve Magazines. It will return in the future after it's been properly reworked.
 
 - Some utilities, passives, and other equipment might not interact or affect each other, the Frame, or weapons as they should. Keep an eye out and let me know.
 
