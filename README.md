@@ -15,7 +15,7 @@ With a diverse selection of components, weapons, and even Exos, Helldivers can t
 
 ----
 
-Press **F6** on the Super Destroyer to open the EXOLab menu and build your loadouts.
+Head to the new terminals on the Super Destroyer to open the EXOLab menu and build your loadouts.
 - Save and load multiple loadout profiles in the management menu.
 - Pressing Deploy updates your currently active profile with your selection and closes the menu.
 - Escape can close the menu without updating.
@@ -27,7 +27,7 @@ Default controls are:
   
 - Space - Jump Jets (Pressing and holding Space on its own fires the jets for vertical lift. Pressing Space along with any directional keys fires the jets for thrust dashing. Holding Space after any launch turns off the descent thrusters for faster falling if needed.)
 
-- Scroll Wheel - Camera distance in third-person view and Zoom control in Optics View.
+- Scroll Wheel - Camera distance in third-person view and Zoom control in Optics View and Scope View.
 
 - B - Optics View
   
@@ -39,12 +39,27 @@ Default controls are:
   
 - R - Reload
 
+- 1 - Left Arm Secondary Function
+
+- 2 - Right Arm Secondary Function
+
 **If your Health HUD map-hiding function gets desynced due to pressing Tab and is invisible, pressing Escape with your map closed should fix it.**
 
 
 ----
 
 **CHANGE LOG:**
+
+- v0.14.212: **Arsenal Expansion**
+	- Added three new weapon pairs:
+		- MLS/FAF-57 Swarm Launcher - Wide-beam, multi-track radar system linked to a battery of highly maneuverable missiles. Able to independently track and fire a missile at 6 separate targets per salvo.
+		- Piledriver - Close-range impact ram with a reloadable charge and heavy armor penetration, originally meant for construction purposes.
+		- DU/AM-108 Anti-Material Cannon - Precision cannon firing 40mm tungsten-core depleted uranium ammunition from a four-round magazine. Equipped with an 8x arm-mounted optic.
+	- Revamped the models of both frames:
+		- Both frames now have semi-decent materials and properly match whatever skin you have equipped to the vanilla Patriot.
+		- The Scout now has shoulders to better carry larger weapons.
+		- The Assault's excited kneeflaps have been hidden. However, she's still as excited as ever to spread democracy.
+	- Added the possibility for EXOLab weapons with secondary functionality. For now, the only weapons that use this are the Anti-Material Cannons for their Scope view, but more will come in the future.
 
 - v0.14.195: **Terminals, Plasmas, Resupplies, and Climates**
 	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound as default. (Though if you manually bound it previously, it should still retain that)
@@ -104,21 +119,15 @@ Default controls are:
   - Unfortunately, this will be the case until this table function is expanded in Hellforge or there's some way to bypass it. (Or I find out I'm just completely missing how to fix it, which is quite likely)
   - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until the HellForge SDK is expanded to allow for this to be fixed.**
 
-- **TENTATIVE FIX IMPLEMENTED** The game doesn't recapture the mouse after launching into a mission.
-  - Working on a fix. For now, you can either press F8 to open the HellForge editor, click inside the menu, and then close the editor, or Alt+Tab out and back into the game.
+- The game doesn't recapture the mouse after closing the EXOLab menu.
+  - Working on a fix. For now, Alt+Tabbing out and back into the game works.
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
 
-- The Tesla Cannons have been hidden for now while I continue to work on the cause of their crash.
-
-- **UPDATED** The Repair and Resupply stratagem has been replaced by the Mender and the Vehicle Resupply Pod.
-
 - The right-arm variant of the ballistic Shield currently has no attack of its own and could crash if you try to attack with it.
 
-- **FIX IMPLEMENTED** Firing the HE-HOW 120 Howitzer causes self-damage to the exo.
-
 - Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
-  - Until I can manage to fix it, if you keep running into the issue, try temporarily disabling the game's quick ads option in the menu.
+  - Until I can manage to fix it, if you keep running into the issue, try temporarily disabling the game's Dynamic Aim option in the menu.
 
 - **FIX IMPLEMENTED** ~~Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo.~~
   - ~~For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.~~
