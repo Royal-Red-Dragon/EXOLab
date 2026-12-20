@@ -50,7 +50,15 @@ Default controls are:
 
 **CHANGE LOG:**
 
-- v0.14.212: **Arsenal Expansion**
+- v0.14.222: **Nexus Release**
+	- The first public release via Nexus!
+	- Added one new weapon pair:
+		- MLS-33 Cluster Grenade Launchers - A heavy grenade launcher firing explosive cluster grenades in quick 3-round bursts. Excellent for wide area chaff clearing.
+	- Added one new vehicle support stratagem:
+		- B/LAS-4040R Monkey Wrench - A short-range, heavy repair laser fed by a backpack power cell. Possesses an advanced diagnostic scanner and improved repair speed.
+	- Submitted the proposed fixes for the Component 314 limitations to the HellForge devs.
+
+- v0.14.213: **Arsenal Expansion**
 	- Added three new weapon pairs:
 		- MLS/FAF-57 Swarm Launcher - Wide-beam, multi-track radar system linked to a battery of highly maneuverable missiles. Able to independently track and fire a missile at 6 separate targets per salvo.
 		- Piledriver - Close-range impact ram with a reloadable charge and heavy armor penetration, originally meant for construction purposes.
@@ -62,7 +70,7 @@ Default controls are:
 	- Added the possibility for EXOLab weapons with secondary functionality. For now, the only weapons that use this are the Anti-Material Cannons for their Scope view, but more will come in the future.
 
 - v0.14.195: **Terminals, Plasmas, Resupplies, and Climates**
-	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound as default. (Though if you manually bound it previously, it should still retain that)
+	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound by default. (Though if you manually bound it previously, it should still retain that)
 	- Added EXOLab's first plasma weapon, the H/PLAS-919 Phased Plasma Repeaters! Plasma weapons are built around having a very small, non-resupply-able magazine that slowly refills itself using the mech's fuel reserves when not firing.
 	- Added a fully reworked vehicle resupply system that's hopefully engaging and encourages teamwork alongside the Mender sidearm, giving those who like to be support a more active role in vehicle operations. 
 		- With the new Vehicle Resupply Pod stratagem, you can call down a pod that contains two Vehicle Resupply Crates. 
@@ -77,7 +85,7 @@ Default controls are:
 	- Added new Utilities: 
 		- "Perimeter Burn" - Support Utility - Fires 4 incendiary canisters in a fan spread 12m in front of the exo, laying down large pools of flame. (BUG - Fire Pools only appear on the Host's side. Top priority to fix.)
 		- "Huntsman Radar Array" - Auxiliary Utility - Gives equipped guided missiles +75% Lock-on Range and increased lock-on speed.
-	- Reworked the Super Destroyer Guidance Uplink: It still allows guided weapons to lock on to targets behind obstacles like terrain, but it also now displays the name of the target and its current health, allowing for better target selection especially when your target is obscured.
+	- Reworked the Super Destroyer Guidance Uplink: It still allows guided weapons to lock on to targets behind obstacles like terrain, but it also now displays the name of the target and its current health, allowing for better target selection, especially when your target is obscured.
 	- Enhanced the Registration Failure alert with more info to help you track down a conflicting mod easier.
 	- Fixed both M-103 Auto-turret Utilities so they should both properly appear now on both Frames, even if equipped to both shoulders.
 	- Tentatively fixed exos damaging themselves when firing the howitzers.
@@ -113,11 +121,11 @@ Default controls are:
 
 - Multiplayer is more unstable than solo. Most features work in solo without issues.
 
-- **CRITICAL** - Due to a limit in the HellForge SDK, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
+- **CRITICAL** - Due to a limit in HellForge, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
 
   - As such, I've had to temporarily disable the Patriot Frame and implement a Frame limit per type to make a pool of sorts: 4 Scouts and 2 Assault are available, allowing for any combination thereof in a team, with the only limit being a max of 2 Assault Frame loadouts deployed into a mission at one time. 
   - Unfortunately, this will be the case until this table function is expanded in Hellforge or there's some way to bypass it. (Or I find out I'm just completely missing how to fix it, which is quite likely)
-  - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until the HellForge SDK is expanded to allow for this to be fixed.**
+  - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until this is fixed.**
 
 - The game doesn't recapture the mouse after closing the EXOLab menu.
   - Working on a fix. For now, Alt+Tabbing out and back into the game works.
@@ -129,12 +137,9 @@ Default controls are:
 - Activating the vanilla weapon first-person aim while using a right-arm custom weapon causes the weapon to detach from your mech and float in a fixed spot.
   - Until I can manage to fix it, if you keep running into the issue, try temporarily disabling the game's Dynamic Aim option in the menu.
 
-- **FIX IMPLEMENTED** ~~Occasionally, the EXOLabs systems (Heat, Fuel, HUD) fail to activate on an exo.~~
-  - ~~For now, it can be fixed by exiting the mech and re-entering it after a couple of seconds.~~
-
 - Some utilities, passives, and other equipment might not interact or affect each other, the Frame, or weapons as they should. Keep an eye out and let me know.
 
-- Expect occasional random crashes that occur when you or teammates call in or board their Exos. I've fixed a few causes already, but there are most likely more. 
+- Expect occasional random crashes that occur when you or teammates call in or board their Exos. I've fixed many causes already, but there are most likely more. 
 
 
 
