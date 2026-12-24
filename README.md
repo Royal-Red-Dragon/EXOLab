@@ -50,10 +50,56 @@ Default controls are:
 
 **CHANGE LOG:**
 
+- v0.14.250: **The Only Good Bug is a Dead Bug**
+	- Added one new weapon pair:
+		- H/SG-121 Canister Carronades - Heavy, triple-barreled, breach-loading 60mm scattergun with a variable mechanized choke. Secondary function toggles between firing a wide spread of dense medium-penetration canister shot and a tight spread of reduced heavy-penetration grapeshot.
+	- Added a new system:
+		- Precision Damage - This new system allows precision weapons, currently only the DU/AM-108 AMCs, to deliver critical damage to heavily armored targets by striking their weak spots. 
+			- Striking a weak spot with a precision weapon will multiply that projectile's damage on a tiered scale, mostly based on the relative difficulty the weak spot would be to hit. 
+			- The ctitical multipliers scale between 2x, 3x, and 4x. 
+			- Successful critical hits and their tier are reported on the HUD.
+	- Added a new settings menu to the EXOLab terminal. Not many options currently, but included are some HUD settings and the option to only have one EXOLab terminal spawn on your ship.
+	- Minor HUD Refresh - New reticles for all weapons with unique family-specific ones to allow better targeting readability, featuring more dynamic elements and animations for better feedback.
+	- Buffs:
+		- MGL-33 Cluster Grenade Launchers 
+			- Greatly increased damage of the main grenade and each bomblet to compensate for reducing the bomblet count for stability reasons.
+				- Increased primary grenade damage to 200% of donor base damage.
+				- Increased bomblet damage to 250% of donor base damage.
+		- Packhorse Auxiliary Utility now also grants +50% ammunition to weapons that reload from ammunition reserves.
+	- Nerfs:
+		- Maximum Armor Rating: Reduced from 8 to 6 across EXOLab frames and components so anti-tank weapons can actually damage a heavily armored mech. 
+			- Armor exceeding the new cap continues to convert into 5% additional health per excess point.
+	- Fixes:	
+		- DU/AM-108 Anti-Material Cannons
+			- Integrated the new Precision Damage system.
+			- Overhauled scoped aiming and projectile alignment.
+			- Improved accuracy at extreme distances.
+			- Added dedicated scoped and third-person reticles.
+			- Added weapon alignment, traversal, muzzle obstruction, and near-hit indicators.
+		- Gladius Pulse Lasers 
+			- Improved visual-effect resource loading.
+			- Added diagnostics for missing projectile and tracer effects.
+		- EXOLab Missile Guidance System 
+			- Improved compatibility with other mods utilizing missile guidance systems. 
+			- Reduced unnecessary Swarm Launcher missile registrations. 
+			- Improved targeting audio playback and lock-state handling.
+		- Increased EXOLab asset isolation to hopefully resolve more issues caused by mod conflicts and changes to vanilla stats.
+		- Disabled the autocannon shell ejection on the Albatross. No more brass rain of shells way bigger than what the ship was firing.
+		- As mentioned in the setting addition, you can now toggle a compact terminal option in the EXOLab settings to reduce the 4 consoles to just the leftmost one.
+		- Improved energy weapon heat generation and firing-state tracking.
+		- Fixed situations where stale HUD or map states could interfere with weapon resource accounting.
+		- Improved map input and health HUD visibility handling.
+		- Improved compatibility with custom WAV files containing additional metadata.
+		- Improved compatibility with mods modifying vanilla weapon and projectile records.
+		- Added weapon registration safeguards to prevent deployment with unavailable or invalid equipment.
+		- Added detailed in-game equipment validation warnings identifying affected weapons and failure reasons.
+		- Preserved saved loadouts containing unavailable equipment so players can replace affected components.
+		- Improved deployment validation for multiplayer sessions.
+	
 - v0.14.222: **Nexus Release**
 	- The first public release via Nexus!
 	- Added one new weapon pair:
-		- MLS-33 Cluster Grenade Launchers - A heavy grenade launcher firing explosive cluster grenades in quick 3-round bursts. Excellent for wide area chaff clearing.
+		- MGL-33 Cluster Grenade Launchers - A heavy grenade launcher firing explosive cluster grenades in quick 3-round bursts. Excellent for wide-area chaff clearing.
 	- Added one new vehicle support stratagem:
 		- B/LAS-4040R Monkey Wrench - A short-range, heavy repair laser fed by a backpack power cell. Possesses an advanced diagnostic scanner and improved repair speed.
 	- Submitted the proposed fixes for the Component 314 limitations to the HellForge devs.
@@ -70,7 +116,7 @@ Default controls are:
 	- Added the possibility for EXOLab weapons with secondary functionality. For now, the only weapons that use this are the Anti-Material Cannons for their Scope view, but more will come in the future.
 
 - v0.14.195: **Terminals, Plasmas, Resupplies, and Climates**
-	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound by default. (Though if you manually bound it previously, it should still retain that)
+	- Added four new terminals to the Super Destroyer that allow you and your squad access to the EXOLab while freeing up F6 for other mods. The option to bind a key to open EXOLab is still in the binding menu, but it has been set to unbound as default. (Though if you manually bound it previously, it should still retain that)
 	- Added EXOLab's first plasma weapon, the H/PLAS-919 Phased Plasma Repeaters! Plasma weapons are built around having a very small, non-resupply-able magazine that slowly refills itself using the mech's fuel reserves when not firing.
 	- Added a fully reworked vehicle resupply system that's hopefully engaging and encourages teamwork alongside the Mender sidearm, giving those who like to be support a more active role in vehicle operations. 
 		- With the new Vehicle Resupply Pod stratagem, you can call down a pod that contains two Vehicle Resupply Crates. 
@@ -85,7 +131,7 @@ Default controls are:
 	- Added new Utilities: 
 		- "Perimeter Burn" - Support Utility - Fires 4 incendiary canisters in a fan spread 12m in front of the exo, laying down large pools of flame. (BUG - Fire Pools only appear on the Host's side. Top priority to fix.)
 		- "Huntsman Radar Array" - Auxiliary Utility - Gives equipped guided missiles +75% Lock-on Range and increased lock-on speed.
-	- Reworked the Super Destroyer Guidance Uplink: It still allows guided weapons to lock on to targets behind obstacles like terrain, but it also now displays the name of the target and its current health, allowing for better target selection, especially when your target is obscured.
+	- Reworked the Super Destroyer Guidance Uplink: It still allows guided weapons to lock on to targets behind obstacles like terrain, but it also now displays the name of the target and its current health, allowing for better target selection especially when your target is obscured.
 	- Enhanced the Registration Failure alert with more info to help you track down a conflicting mod easier.
 	- Fixed both M-103 Auto-turret Utilities so they should both properly appear now on both Frames, even if equipped to both shoulders.
 	- Tentatively fixed exos damaging themselves when firing the howitzers.
@@ -124,13 +170,15 @@ Default controls are:
 - **CRITICAL** - Due to a limit in HellForge, there is currently a limit on how many Exos can be registered at a time. Table 314 appears to be where Exos are registered; it only has 12 slots, and 6 are already taken: 4 are taken by the vanilla Exosuits and 2 by the two variants of Automaton Strider, Scout and Reinforced. For EXOLab to work the way I want it to, all Frame variants need to be registered once per player, meaning that for the three default frames, Scout, Patriot, and Assault, I'd need 12 slots to register them all for every player. 
 
   - As such, I've had to temporarily disable the Patriot Frame and implement a Frame limit per type to make a pool of sorts: 4 Scouts and 2 Assault are available, allowing for any combination thereof in a team, with the only limit being a max of 2 Assault Frame loadouts deployed into a mission at one time. 
-  - Unfortunately, this will be the case until this table function is expanded in Hellforge or there's some way to bypass it. (Or I find out I'm just completely missing how to fix it, which is quite likely)
+  - Unfortunately, this will be the case until this table function is expanded in Hellforge.
   - **NOTE: Any mods that add their own Exosuits will be incompatible with EXOLab until this is fixed.**
 
 - The game doesn't recapture the mouse after closing the EXOLab menu.
   - Working on a fix. For now, Alt+Tabbing out and back into the game works.
 
 - The Repulsor Support Utility does not have any visuals or sounds yet, but it does stagger nearby enemies when fired.
+
+- The fire pools left by the Perimeter Burn Support Utility's grenades only appear for the host. Clients cannot see, hear, or be damaged by them.
 
 - The right-arm variant of the ballistic Shield currently has no attack of its own and could crash if you try to attack with it.
 
