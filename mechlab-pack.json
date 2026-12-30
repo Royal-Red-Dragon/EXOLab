@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pack_id": "somethinglurks.mechlab.core-passives",
   "display_name": "EXOLab Standard Equipment and Built-in Frames",
-  "version": "0.14.250",
+  "version": "0.14.252",
   "frames": [
     {
       "id": "somethinglurks.frame.scout",

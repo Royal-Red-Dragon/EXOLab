@@ -5,6 +5,8 @@ An overhaul of the Exos in Helldivers 2, allowing full customization and more.
 Morgunson Arsenal presents the next step in dispensing democracy with their patented exosuits: Modularity! 
 With a diverse selection of components, weapons, and even Exos, Helldivers can tune their fighting walkers for their preferred style of combat and deliver MAXIMUM LIBERATION!
 
+**DEVELOPMENT BUILD - v0.14.252**
+
 **REQUIREMENTS:**
 - HellForge 0.5.0
 - Bingus Shared Loader
@@ -43,12 +45,34 @@ Default controls are:
 
 - 2 - Right Arm Secondary Function
 
+**CONTROLLER SUPPORT:**
+
+- Use an XInput controller or enable Steam Input with a gamepad layout.
+- Press A at an EXOLab terminal. Move the cursor with the left stick, scroll with the right stick, select with A, and go back with B.
+- While piloting, press LB or RB for your Support or Auxiliary Utility. Press left or right on the D-pad for the corresponding arm's Secondary Function.
+- Select Controller Help in the EXOLab menu for the full control list.
+
+**EQUIPMENT EDITOR:**
+
+- Open Settings in the EXOLab terminal and select Equipment Editor. Pick a Frame, weapon, Utility, Reactor, or Passive, then select Save Tuning and restart the game.
+- Each weapon has one set of adjustments for both arms. You can still fire, reload, and switch modes independently.
+- In multiplayer, the host's EXOLab tuning applies to the squad. You can view it in the editor while your own settings stay on standby. Your settings return when you leave the lobby.
+- For changes made directly in HellForge's editor, enable host stat sharing to cover fields outside EXOLab's editor.
+
 **If your Health HUD map-hiding function gets desynced due to pressing Tab and is invisible, pressing Escape with your map closed should fix it.**
 
 
 ----
 
 **CHANGE LOG:**
+
+- v0.14.252: **Field Adjustments** (Development)
+	- Added controller support for the EXOLab terminals, loadout naming, and Exosuit functions.
+	- Added the Equipment Editor to the EXOLab Settings menu.
+		- Combined the left and right variants of all 25 weapon pairs into one entry per weapon.
+		- Added host-controlled equipment tuning for multiplayer, including players joining a game in progress.
+	- Improved compatibility with mods and HellForge edits that change vanilla donor equipment, including the SH-55 Ballistic Shield.
+	- Removed the unfinished freelook system and its keybindings.
 
 - v0.14.250: **The Only Good Bug is a Dead Bug**
 	- Added one new weapon pair:
@@ -164,6 +188,8 @@ Default controls are:
 
 
 **KNOWN ISSUES:**
+
+- After a mid-mission join or host migration, some equipment changes may require a return to the ship and a fresh deployment.
 
 - Multiplayer is more unstable than solo. Most features work in solo without issues.
 

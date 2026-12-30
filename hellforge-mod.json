@@ -2,8 +2,8 @@
   "format": 1,
   "id": "somethinglurks.mech-lab",
   "name": "EXOLab",
-  "version": "0.14.250",
-  "description": "EXOLab - The Only Good Bug is a Dead Bug",
+  "version": "0.14.252",
+  "description": "EXOLab - Field Adjustments",
   "gameplay": true,
   "code": {
     "dll": "mechlab.dll",
