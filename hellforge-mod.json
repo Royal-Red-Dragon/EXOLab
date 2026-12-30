@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "somethinglurks.mech-lab",
+  "name": "EXOLab",
+  "version": "0.14.250",
+  "description": "EXOLab - The Only Good Bug is a Dead Bug",
+  "gameplay": true,
+  "code": {
+    "dll": "mechlab.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  },
+  "icon": "icon.png"
+}
+
+
+
+
+
+

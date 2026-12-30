@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "pack_id": "somethinglurks.mechlab.core-passives",
+  "display_name": "EXOLab Standard Equipment and Built-in Frames",
+  "version": "0.14.250",
+  "frames": [
+    {
+      "id": "somethinglurks.frame.scout",
+      "name": "Scout Frame",
+      "designation": "EXO-99S",
+      "description": "Light reconnaissance frame with enhanced mobility, jump-jets and independent sprinting.",
+      "armor_class": "light",
+      "health_class": "light",
+      "speed_class": "fast",
+      "innate_abilities": [
+        "Sprint",
+        "Jump-Jets"
+      ],
+      "slots": [
+        {
+          "id": "weapon.left_arm",
+          "kind": "weapon",
+          "position": "Left Arm"
+        },
+        {
+          "id": "weapon.right_arm",
+          "kind": "weapon",
+          "position": "Right Arm"
+        },
+        {
+          "id": "passive.1",
+          "kind": "passive",
+          "position": "Passive 1"
+        },
+        {
+          "id": "passive.2",
+          "kind": "passive",
+          "position": "Passive 2"
+        },
+        {
+          "id": "utility.1",
+          "kind": "utility",
+          "position": "Support Utility"
+        },
+        {
+          "id": "utility.2",
+          "kind": "utility",
+          "position": "Auxiliary Utility"
+        },
+        {
+          "id": "reactor.1",
+          "kind": "reactor",
+          "position": "Reactor"
+        }
+      ]
+    },
+    {
+      "id": "somethinglurks.frame.soldier",
+      "name": "Patriot Frame",
+      "designation": "EXO-45M",
+      "description": "Unmodified Patriot chassis stats, standard walking speed, innate sprint, dual weapon mounts, two passives, separate support/auxiliary utilities and reactor.",
+      "armor_class": "standard",
+      "health_class": "standard",
+      "speed_class": "standard",
+      "innate_abilities": [
+        "Sprint"
+      ],
+      "slots": [
+        {
+          "id": "weapon.left_arm",
+          "kind": "weapon",
+          "position": "Left Arm"
+        },
+        {
+          "id": "weapon.right_arm",
+          "kind": "weapon",
+          "position": "Right Arm"
+        },
+        {
+          "id": "passive.1",
+          "kind": "passive",
+          "position": "Passive 1"
+        },
+        {
+          "id": "passive.2",
+          "kind": "passive",
+          "position": "Passive 2"
+        },
+        {
+          "id": "utility.1",
+          "kind": "utility",
+          "position": "Support Utility"
+        },
+        {
+          "id": "utility.2",
+          "kind": "utility",
+          "position": "Auxiliary Utility"
+        },
+        {
+          "id": "reactor.1",
+          "kind": "reactor",
+          "position": "Reactor"
+        }
+      ]
+    },
+    {
+      "id": "somethinglurks.frame.assault",
+      "name": "Assault Frame",
+      "designation": "EXO-117A",
+      "description": "Reinforced heavy chassis with high armor, a deliberate gait and slower traverse.",
+      "armor_class": "heavy",
+      "health_class": "heavy",
+      "speed_class": "slow",
+      "innate_abilities": [
+        "Sprint"
+      ],
+      "slots": [
+        {
+          "id": "weapon.left_arm",
+          "kind": "weapon",
+          "position": "Left Arm"
+        },
+        {
+          "id": "weapon.right_arm",
+          "kind": "weapon",
+          "position": "Right Arm"
+        },
+        {
+          "id": "passive.1",
+          "kind": "passive",
+          "position": "Passive 1"
+        },
+        {
+          "id": "passive.2",
+          "kind": "passive",
+          "position": "Passive 2"
+        },
+        {
+          "id": "utility.1",
+          "kind": "utility",
+          "position": "Support Utility"
+        },
+        {
+          "id": "utility.2",
+          "kind": "utility",
+          "position": "Auxiliary Utility"
+        },
+        {
+          "id": "reactor.1",
+          "kind": "reactor",
+          "position": "Reactor"
+        }
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "id": "somethinglurks.weapon.patriot-rocket-left",
+      "name": "MLS-45 Rocket Launcher / Left",
+      "description": "The EXO-45's standard anti-tank weapon system.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    },
+    {
+      "id": "somethinglurks.weapon.patriot-rocket-right",
+      "name": "MLS-45 Rocket Launcher / Right",
+      "description": "The EXO-45's standard anti-tank weapon system.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    },
+    {
+      "id": "somethinglurks.weapon.patriot-gatling-left",
+      "name": "GAU-45 Rotary Machine Gun / Left",
+      "description": "The EXO-45 Patriot's standard anti-infantry weapon system.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "medium"
+    },
+    {
+      "id": "somethinglurks.weapon.patriot-gatling-right",
+      "name": "GAU-45 Rotary Machine Gun / Right",
+      "description": "The EXO-45 Patriot's standard anti-infantry weapon system.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "medium"
+    },
+    {
+      "id": "somethinglurks.weapon.emancipator-autocannon-left",
+      "name": "AC-49 Autocannon / Left",
+      "description": "The EXO-49 Emancipator's standard weapon system.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.emancipator-autocannon-right",
+      "name": "AC-49 Autocannon / Right",
+      "description": "The EXO-49 Emancipator's standard weapon system.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.compatriot-gatling-left",
+      "name": "GAU-45c High-Capacity Rotary Machine Gun / Left",
+      "description": "Variant of the GAU-45 with increased ammunition reserves.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "medium"
+    },
+    {
+      "id": "somethinglurks.weapon.compatriot-gatling-right",
+      "name": "GAU-45c High-Capacity Rotary Machine Gun / Right",
+      "description": "Variant of the GAU-45 with increased ammunition reserves.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "medium"
+    },
+    {
+      "id": "somethinglurks.weapon.lumberer-flamethrower-left",
+      "name": "FLAM-51 Flamethrower / Left",
+      "description": "Lumberer flamethrower powered by the Exo's reactor fuel.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "projectors"
+    },
+    {
+      "id": "somethinglurks.weapon.lumberer-flamethrower-right",
+      "name": "FLAM-51 Flamethrower / Right",
+      "description": "Lumberer flamethrower powered by the Exo's reactor fuel.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "projectors"
+    },
+    {
+      "id": "somethinglurks.weapon.lumberer-cannon-left",
+      "name": "AT-51 Anti-Tank Cannon / Left",
+      "description": "The EXO-51 Lumberer's standard anti-tank weapon system.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "preview_image": "previews/at51.bmp",
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.lumberer-cannon-right",
+      "name": "AT-51 Anti-Tank Cannon / Right",
+      "description": "The EXO-51 Lumberer's standard anti-tank weapon system.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "preview_image": "previews/at51.bmp",
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.breakthrough-shield-left",
+      "name": "SH-55 Ballistic Shield / Left",
+      "description": "The EXO-55's standard heavy-armor ballistic shield defensive system.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "preview_image": "previews/sh55.bmp",
+      "category": "miscellaneous"
+    },
+    {
+      "id": "somethinglurks.weapon.breakthrough-shield-right",
+      "name": "SH-55 Ballistic Shield / Right",
+      "description": "The EXO-55's standard heavy-armor ballistic shield defensive system.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "preview_image": "previews/sh55.bmp",
+      "category": "miscellaneous"
+    },
+    {
+      "id": "somethinglurks.weapon.breakthrough-flak-left",
+      "name": "SG-55 Flak Cannon / Left",
+      "description": "The EXO-55 Breaker's standard anti-infantry weapon system, also effective against armored targets at close range.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.breakthrough-flak-right",
+      "name": "SG-55 Flak Cannon / Right",
+      "description": "The EXO-55 Breaker's standard anti-infantry weapon system, also effective against armored targets at close range.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.spearhead-loft-left",
+      "name": "MLS/FAF-7 Ballista / Left",
+      "description": "Guided top-attack missile system. Missile maneuverability limits prevent accurate fire on targets within the 65 m Dead Zone.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "targeting_stats": {
+        "profile": "HEAVY",
+        "max_range_m": 350,
+        "lock_time_s": 1.4,
+        "dead_zone_m": 65,
+        "terrain_los": true,
+        "loft_angle_deg": 30,
+        "loft_height_cap_m": 18,
+        "uplink_range_multiplier": 1.15,
+        "uplink_lock_time_add_s": 1,
+        "uplink_terrain_los_bypass": true
+      },
+      "category": "launchers",
+      "subcategory": "guided"
+    },
+    {
+      "id": "somethinglurks.weapon.ballista-right",
+      "name": "MLS/FAF-7 Ballista / Right",
+      "description": "Guided top-attack missile system. Missile maneuverability limits prevent accurate fire on targets within the 65 m Dead Zone.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "targeting_stats": {
+        "profile": "HEAVY",
+        "max_range_m": 350,
+        "lock_time_s": 1.4,
+        "dead_zone_m": 65,
+        "terrain_los": true,
+        "loft_angle_deg": 30,
+        "loft_height_cap_m": 18,
+        "uplink_range_multiplier": 1.15,
+        "uplink_lock_time_add_s": 1,
+        "uplink_terrain_los_bypass": true
+      },
+      "category": "launchers",
+      "subcategory": "guided"
+    },
+    {
+      "id": "somethinglurks.weapon.swarm57-left",
+      "name": "MLS/FAF-57 Swarm Launcher / Left",
+      "designation": "MLS/FAF-57",
+      "description": "Wide-beam, multi-track radar system linked to a battery of highly maneuverable missiles. Able to independently track and fire a missile at 6 separate targets per salvo.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "guided"
+    },
+    {
+      "id": "somethinglurks.weapon.swarm57-right",
+      "name": "MLS/FAF-57 Swarm Launcher / Right",
+      "designation": "MLS/FAF-57",
+      "description": "Wide-beam, multi-track radar system linked to a battery of highly maneuverable missiles. Able to independently track and fire a missile at 6 separate targets per salvo.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "guided"
+    },
+    {
+      "id": "somethinglurks.weapon.heavy-machine-gun-left",
+      "name": "H/MG-206EXO Drumbeat / Left",
+      "description": "Belt-fed heavy machine gun designed for effecient use on both light and heavy targets.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.heavy-machine-gun-right",
+      "name": "H/MG-206EXO Drumbeat / Right",
+      "description": "Belt-fed heavy machine gun designed for effecient use on both light and heavy targets.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.suffrage-left",
+      "name": "AC/AT-3 Suffrage Assault Cannon / Left",
+      "designation": "AC/AT-3",
+      "description": "A lightweight, but heavy anti-tank autocannon pulled from prototype light tanks for Exo-use. Decent damage and rate of fire, but the recoil management systems were left behind.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.suffrage-right",
+      "name": "AC/AT-3 Suffrage Assault Cannon / Right",
+      "designation": "AC/AT-3",
+      "description": "A lightweight, but heavy anti-tank autocannon pulled from prototype light tanks for Exo-use. Decent damage and rate of fire, but the recoil management systems were left behind.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.phased-plasma-repeater-left",
+      "name": "H/PLAS-919 Phased Plasma Repeater / Left",
+      "designation": "H/PLAS-919",
+      "description": "High-power phased plasma emitters with a limited cyclic gas chamber tapped into the frame's reactor fuel generators.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "energy",
+      "subcategory": "plasma"
+    },
+    {
+      "id": "somethinglurks.weapon.phased-plasma-repeater-right",
+      "name": "H/PLAS-919 Phased Plasma Repeater / Right",
+      "designation": "H/PLAS-919",
+      "description": "High-power phased plasma emitters with a limited cyclic gas chamber tapped into the frame's reactor fuel generators.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "energy",
+      "subcategory": "plasma"
+    },
+    {
+      "id": "somethinglurks.weapon.guillotine-left",
+      "name": "H/LAS-220 Guillotine Heavy Laser Cannon / Left",
+      "designation": "H/LAS-220",
+      "description": "Heavy reactor-linked laser cannon that fires a sustained beam carrying over three times the power of its support weapon cousin.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "energy",
+      "subcategory": "laser"
+    },
+    {
+      "id": "somethinglurks.weapon.guillotine-right",
+      "name": "H/LAS-220 Guillotine Heavy Laser Cannon / Right",
+      "designation": "H/LAS-220",
+      "description": "Heavy reactor-linked laser cannon that fires a sustained beam carrying over three times the power of its support weapon cousin.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "energy",
+      "subcategory": "laser"
+    },
+    {
+      "id": "somethinglurks.weapon.eagle-roar-left",
+      "name": "H/GAU-88 Eagle Roar Vulcan Cannon / Left",
+      "designation": "H/GAU-88",
+      "description": "The rotary cannon pulled straight from a venerable Eagle fighter. Blessed with a blistering 2,500 RPM, but not the Eagle's ammunition storage.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.eagle-roar-right",
+      "name": "H/GAU-88 Eagle Roar Vulcan Cannon / Right",
+      "designation": "H/GAU-88",
+      "description": "The rotary cannon pulled straight from a venerable Eagle fighter. Blessed with a blistering 2,500 RPM, but not the Eagle's ammunition storage.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.gladius-left",
+      "name": "LAS-177 Gladius Rotary Pulse Laser / Left",
+      "designation": "LAS-177",
+      "description": "Rotary laser emitter firing medium-armor penetrating bolts at 1,500 RPM. Caution, excessive heat generation.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "energy",
+      "subcategory": "laser"
+    },
+    {
+      "id": "somethinglurks.weapon.gladius-right",
+      "name": "LAS-177 Gladius Rotary Pulse Laser / Right",
+      "designation": "LAS-177",
+      "description": "Rotary laser emitter firing medium-armor penetrating bolts at 1,500 RPM. Caution, excessive heat generation.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "energy",
+      "subcategory": "laser"
+    },
+    {
+      "id": "somethinglurks.weapon.tesla-left",
+      "name": "H/ARC-13 Tesla Cannon / Left",
+      "designation": "H/ARC-13",
+      "description": "Uses the native ARC-3 discharge. Generates heat while charging or holding and purges 10 heat on firing.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "energy",
+      "subcategory": "exotic"
+    },
+    {
+      "id": "somethinglurks.weapon.tesla-right",
+      "name": "H/ARC-13 Tesla Cannon / Right",
+      "designation": "H/ARC-13",
+      "description": "Uses the native ARC-3 discharge. Generates heat while charging or holding and purges 10 heat on firing.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "energy",
+      "subcategory": "exotic"
+    },
+    {
+      "id": "somethinglurks.weapon.chemical-left",
+      "name": "AF/TX-86 Anti-Fauna Chemical Projector / Left",
+      "designation": "AF/TX-86",
+      "description": "Heavy projector that releases a continuous spray of chemical TX-41, enhanced with several highly corrosive acids which reduce hostile armor effectiveness.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "projectors",
+      "subcategory": ""
+    },
+    {
+      "id": "somethinglurks.weapon.chemical-right",
+      "name": "AF/TX-86 Anti-Fauna Chemical Projector / Right",
+      "designation": "AF/TX-86",
+      "description": "Heavy projector that releases a continuous spray of chemical TX-41, enhanced with several highly corrosive acids which reduce hostile armor effectiveness.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "projectors",
+      "subcategory": ""
+    },
+    {
+      "id": "somethinglurks.weapon.libertas-left",
+      "name": "X/RS-808 Libertas Rail Cannon / Left",
+      "designation": "X/RS-808",
+      "description": "Experimental hyper-velocity electromagnetic rail cannon based on the successful RS-422 handheld railgun. The weapon's increased size permits the installation of proper safety mechanisms to prevent catatrophic failures.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.libertas-right",
+      "name": "X/RS-808 Libertas Rail Cannon / Right",
+      "designation": "X/RS-808",
+      "description": "Experimental hyper-velocity electromagnetic rail cannon based on the successful RS-422 handheld railgun. The weapon's increased size permits the installation of proper safety mechanisms to prevent catatrophic failures.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "anti-tank"
+    },
+    {
+      "id": "somethinglurks.weapon.piledriver-left",
+      "name": "Piledriver / Left",
+      "designation": "Piledriver",
+      "description": "Close-range impact ram with a reloadable charge and heavy armor penetration, originally meant for construction purposes.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "miscellaneous"
+    },
+    {
+      "id": "somethinglurks.weapon.piledriver-right",
+      "name": "Piledriver / Right",
+      "designation": "Piledriver",
+      "description": "Close-range impact ram with a reloadable charge and heavy armor penetration, originally meant for construction purposes.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "miscellaneous"
+    },
+    {
+      "id": "somethinglurks.weapon.duam108-left",
+      "name": "DU/AM-108 Anti-Material Cannon / Left",
+      "designation": "DU/AM-108",
+      "description": "Precision cannon firing 40mm tungsten-core depleted uranium ammunition from a four-round magazine. Equipped with an 8x arm-mounted optic.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.duam108-right",
+      "name": "DU/AM-108 Anti-Material Cannon / Right",
+      "designation": "DU/AM-108",
+      "description": "Precision cannon firing 40mm tungsten-core depleted uranium ammunition from a four-round magazine. Equipped with an 8x arm-mounted optic.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.hsg121-left",
+      "name": "H/SG-121 Canister Carronade / Left",
+      "designation": "H/SG-121",
+      "description": "Heavy, triple-barreled, breach-loading 60mm scattergun with a variable mechanized choke. Secondary function toggles between firing a wide spread of dense medium-penetration canister shot and a tight spread of reduced heavy-penetration grapeshot.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.hsg121-right",
+      "name": "H/SG-121 Canister Carronade / Right",
+      "designation": "H/SG-121",
+      "description": "Heavy, triple-barreled, breach-loading 60mm scattergun with a variable mechanized choke. Secondary function toggles between firing a wide spread of dense medium-penetration canister shot and a tight spread of reduced heavy-penetration grapeshot",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.howitzer-left",
+      "name": "HE/HOW-120 High-Explosive Howitzer / Left",
+      "designation": "HE/HOW-120",
+      "description": "Heavy cannon armature that fires a low-velocty 120mm high-explosive artillery shell with an greatly increased blast radius.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.howitzer-right",
+      "name": "HE/HOW-120 High-Explosive Howitzer / Right",
+      "designation": "HE/HOW-120",
+      "description": "Heavy cannon armature that fires a low-velocty 120mm high-explosive artillery shell with an greatly increased blast radius.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "ballistic",
+      "subcategory": "heavy"
+    },
+    {
+      "id": "somethinglurks.weapon.micro-rockets-left",
+      "name": "MMLS-1414 Micro Rocket Pod / Left",
+      "designation": "MMLS-1414",
+      "description": "Multiple linked pods that rapidly launch reduced-payload rockets at a very high rate of fire.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    },
+    {
+      "id": "somethinglurks.weapon.micro-rockets-right",
+      "name": "MMLS-1414 Micro Rocket Pod / Right",
+      "designation": "MMLS-1414",
+      "description": "Multiple linked pods that rapidly launch reduced-payload rockets at a very high rate of fire.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    },
+    {
+      "id": "somethinglurks.weapon.mgl33-left",
+      "name": "MGL-33 Cluster Launcher / Left",
+      "designation": "MGL-33",
+      "description": "A heavy grenade launcher firing explosive cluster grenades in quick 3-round bursts. Excellent for wide area chaff clearing.",
+      "supported_positions": [
+        "left_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    },
+    {
+      "id": "somethinglurks.weapon.mgl33-right",
+      "name": "MGL-33 Cluster Launcher / Right",
+      "designation": "MGL-33",
+      "description": "A heavy grenade launcher firing explosive cluster grenades in quick 3-round bursts. Excellent for wide area chaff clearing.",
+      "supported_positions": [
+        "right_arm"
+      ],
+      "category": "launchers",
+      "subcategory": "unguided"
+    }
+  ],
+  "passives": [
+    {
+      "id": "somethinglurks.passive.environmental-insulation",
+      "name": "Environmental Insulation",
+      "description": "Halves the reactor penalties from Extreme Cold and Intense Heat. Keeps the full climate bonuses.",
+      "category": "reactor"
+    },
+    {
+      "id": "somethinglurks.passive.internal-cooling-matrix",
+      "name": "Internal Cooling Matrix",
+      "description": "Raises reactor heat dissipation by 50%.",
+      "category": "reactor"
+    },
+    {
+      "id": "somethinglurks.passive.internal-magazine",
+      "name": "Internal Magazine",
+      "description": "Increases each equipped ammunition-fed weapon capacity by 25%.",
+      "category": "combat"
+    },
+    {
+      "id": "somethinglurks.passive.bulk-internal-magazine",
+      "name": "Bulk Internal Magazine",
+      "description": "Increases equipped ammunition-fed weapon capacity by 50%; reduces walking and sprinting speed by 10%.",
+      "category": "combat"
+    },
+    {
+      "id": "somethinglurks.passive.advanced-ballistic-feed",
+      "name": "Advanced Ballistic Feed",
+      "description": "Increases rate of fire by 20% on compatible ballistic cannon and machine-gun mounts.",
+      "category": "combat"
+    },
+    {
+      "id": "somethinglurks.passive.overclocked-servos",
+      "name": "Overclocked Servos",
+      "description": "Increases sprinting speed by 35%, but increases reactor heat generation by 30%.",
+      "category": "mobility"
+    },
+    {
+      "id": "somethinglurks.passive.enhanced-actuators",
+      "name": "Enhanced Actuators",
+      "description": "Enables omnidirectional sprinting.",
+      "category": "mobility"
+    },
+    {
+      "id": "somethinglurks.passive.expanded-fuel-tanks",
+      "name": "Expanded Fuel Tanks",
+      "description": "Raises maximum fuel reserves by 50 units.",
+      "category": "fuel"
+    },
+    {
+      "id": "somethinglurks.passive.atmospheric-fuel-condenser",
+      "name": "Atmospheric Fuel Condenser",
+      "description": "Increases passive fuel regeneration by 50%.",
+      "category": "fuel"
+    },
+    {
+      "id": "somethinglurks.passive.applique-armor",
+      "name": "Applique Armor",
+      "description": "+15% hull integrity and +1 hull armor rating. -20% movement speed.",
+      "category": "integrity"
+    },
+    {
+      "id": "somethinglurks.passive.triple-heat-sink",
+      "name": "Triple Heat Sink",
+      "description": "Increases maximum reactor heat capacity by 50 units.",
+      "category": "reactor"
+    },
+    {
+      "id": "somethinglurks.passive.gyroscopic-stabilisers",
+      "name": "Gyroscopic Stabilisers",
+      "description": "Reduces compatible weapon horizontal and vertical spread by 30%.",
+      "category": "combat"
+    },
+    {
+      "id": "somethinglurks.passive.lightweight-transmission",
+      "name": "Lightweight Transmission",
+      "category": "mobility",
+      "description": "+15% maximum walking and sprinting speed."
+    },
+    {
+      "id": "somethinglurks.passive.enhanced-servo-motors",
+      "name": "Enhanced Servo Motors",
+      "category": "mobility",
+      "description": "+30% chassis rotation speed."
+    },
+    {
+      "id": "somethinglurks.passive.precision-fire-control",
+      "name": "Precision Fire Control",
+      "category": "combat",
+      "description": "-25% weapon spread."
+    },
+    {
+      "id": "somethinglurks.passive.high-pressure-chambers",
+      "name": "High-Pressure Chambers",
+      "category": "combat",
+      "description": "+15% ballistic projectile velocity."
+    },
+    {
+      "id": "somethinglurks.passive.capacitor-overcharge",
+      "name": "Capacitor Overcharge",
+      "category": "reactor",
+      "description": "+15% Energy weapon damage. +20% heat generation applies now."
+    },
+    {
+      "id": "somethinglurks.passive.optimized-charge-circuitry",
+      "name": "Optimized Charge Circuitry",
+      "category": "reactor",
+      "description": "-25% Energy weapon charge time."
+    },
+    {
+      "id": "somethinglurks.passive.automated-loading-mechanism",
+      "name": "Automated Loading Mechanism",
+      "category": "combat",
+      "description": "-30% reload time for magazine-fed weapons."
+    },
+    {
+      "id": "somethinglurks.passive.reinforced-stomp-actuators",
+      "name": "Reinforced Stomp Actuators",
+      "category": "combat",
+      "description": "+200% stomp melee damage."
+    },
+    {
+      "id": "somethinglurks.passive.enhanced-hydraulic-pressure",
+      "name": "Enhanced Hydraulic Pressure (NOT FUNCTIONAL)",
+      "category": "combat",
+      "description": "WIP. Not functional yet."
+    },
+    {
+      "id": "somethinglurks.passive.reinforced-internal-structure",
+      "name": "Reinforced Internal Structure",
+      "category": "integrity",
+      "description": "+25% maximum hull integrity."
+    },
+    {
+      "id": "somethinglurks.passive.hardened-cockpit",
+      "name": "Hardened Cockpit",
+      "category": "integrity",
+      "description": "+50% health and constitution for the three cockpit zones."
+    },
+    {
+      "id": "somethinglurks.passive.armored-weapon-housings",
+      "name": "Armored Weapon Housings",
+      "category": "integrity",
+      "description": "+50% arm weapon integrity and +1 arm armor rating."
+    },
+    {
+      "id": "somethinglurks.passive.heavy-composite-plating",
+      "name": "Heavy Composite Plating",
+      "category": "integrity",
+      "description": "+1 armor rating for hull, damage zones and both arms. -15% movement speed."
+    },
+    {
+      "id": "somethinglurks.passive.internal-spall-liner",
+      "name": "Internal Spall Liner",
+      "category": "integrity",
+      "description": "-25% damage forwarded to the hull from chassis damage zones."
+    },
+    {
+      "id": "somethinglurks.passive.blast-dampeners",
+      "name": "Blast Dampeners",
+      "category": "integrity",
+      "description": "-30% incoming explosion damage to the chassis."
+    },
+    {
+      "id": "somethinglurks.passive.expanded-utility-reservoir",
+      "name": "Expanded Utility Reservoir",
+      "category": "utility",
+      "description": "+50% capacity for compatible Utilities."
+    },
+    {
+      "id": "somethinglurks.passive.rapid-utility-cycling",
+      "name": "Rapid Utility Cycling",
+      "category": "utility",
+      "description": "-25% cooldown for Utilities cooldowns."
+    },
+    {
+      "id": "somethinglurks.passive.improved-coolant-circulation",
+      "name": "Improved Coolant Circulation",
+      "category": "reactor",
+      "description": "+25% heat dissipation."
+    },
+    {
+      "id": "somethinglurks.passive.thermal-buffer",
+      "name": "Thermal Buffer",
+      "category": "reactor",
+      "description": "+30% reactor heat capacity."
+    },
+    {
+      "id": "somethinglurks.passive.efficient-power-distribution",
+      "name": "Efficient Power Distribution",
+      "category": "reactor",
+      "description": "-20% heat generation."
+    },
+    {
+      "id": "somethinglurks.passive.auxiliary-power-bus",
+      "name": "Auxiliary Power Bus",
+      "category": "utility",
+      "description": "+25% reach and width for the MKS-9 Smoke Launcher fan. -Needs Rework-"
+    },
+    {
+      "id": "somethinglurks.passive.optimized-resupply-ports",
+      "name": "Optimized Resupply Ports",
+      "category": "utility",
+      "description": "+50% arm ammunition from the EXOLab repair and rearm platform. -Needs Rework-"
+    },
+    {
+      "id": "somethinglurks.passive.dreadnought-protocol",
+      "name": "Dreadnought Protocol",
+      "category": "combat-tuning",
+      "description": "+40% integrity and +1 armor for hull, damage zones and both arms. -25% movement and -20% turning. Restores 1 HP/s to the pilot."
+    },
+    {
+      "id": "somethinglurks.passive.marksman-protocol",
+      "name": "Marksman Protocol",
+      "category": "combat-tuning",
+      "description": "-65% weapon spread, +20% projectile velocity, and -15% fire rate."
+    },
+    {
+      "id": "somethinglurks.passive.berserker-protocol",
+      "name": "Berserker Protocol",
+      "category": "combat-tuning",
+      "description": "+40% fire rate, +20% mounted weapon damage, -30% ammunition capacity, and +30% heat generation."
+    },
+    {
+      "id": "somethinglurks.passive.vanguard-protocol",
+      "name": "Vanguard Protocol",
+      "category": "combat-tuning",
+      "description": "+20% movement, +10% turning, +300% stomp damage, and +25% weapon spread."
+    },
+    {
+      "id": "somethinglurks.passive.quartermaster-protocol",
+      "name": "Quartermaster Protocol",
+      "category": "combat-tuning",
+      "description": "+100% weapon ammunition and +50% Support Utility charges. -35% movement speed. Weapon capacity limits apply."
+    },
+    {
+      "id": "somethinglurks.passive.fuel-system",
+      "name": "Motivator Fuel Conversion",
+      "category": "mobility",
+      "description": "Sprinting consumes reactor fuel instead of generating heat."
+    }
+  ],
+  "utilities": [
+    {
+      "id": "somethinglurks.utility.smoke-launchers",
+      "name": "Smoke Curtain Launchers",
+      "description": "Launches a fan spread of 4 smoke bursts 8 m forward. 50 charges and a 12-second cooldown.",
+      "category": "auxiliary"
+    },
+    {
+      "id": "somethinglurks.utility.exo-stratagem-launcher",
+      "name": "Stratagem Launcher",
+      "description": "Allows the pilot to launch beacons through the normal stratagem controls. Uses normal stratagem usage counts and cooldowns.",
+      "category": "support"
+    },
+    {
+      "id": "somethinglurks.utility.auto-defense-turret",
+      "name": "A/M-103_R Auto-Defense Turret",
+      "description": "Right shoulder mounted autonomouse defense turret. 500-round magazine.",
+      "category": "support"
+    },
+    {
+      "id": "somethinglurks.utility.super-destroyer-guidance-uplink",
+      "name": "Super Destroyer Guidance Uplink",
+      "description": "A high-gain network uplink system that links the Exosuit's Targeting System directly into the Super Destroyer's sub-orbital sensor suite and enemy recognition database. Allows guided weapon to lock onto hostiles without requiring line of sight while also display the target's name and current health.",
+      "category": "auxiliary",
+      "status": "deployable"
+    },
+    {
+      "id": "somethinglurks.utility.auto-defense-turret-left",
+      "name": "A/M-103_L Auto-Defense Turret",
+      "category": "auxiliary",
+      "description": "Left shoulder mounted autonomouse defense turret. 500-round magazine."
+    },
+    {
+      "id": "somethinglurks.utility.repulsor",
+      "name": "Repulsor - Proximity Impulse Emitter",
+      "category": "support",
+      "description": "Staggers hostile targets within 8 m with no damage. 15-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.fumigator",
+      "name": "Fumigator - Gas Curtain Launchers",
+      "category": "support",
+      "description": "Launches a fan spread of 4 gas bursts 12 m forward. 20 charges and a 20-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.incendiary-fumigator",
+      "name": "Perimeter Burn - Incendiary Curtain Launchers",
+      "category": "support",
+      "description": "Launches a fan spread of 4 incendiary bursts 12 m forward. 20 charges and a 20-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.quench",
+      "name": "Emergency Thermal Purge",
+      "category": "support",
+      "description": "Emergency thermal shunt . Vents 75% of current reactor heat and creates a stock smoke cloud. 45-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.pacifier",
+      "name": "Stasis - Directed EMS Launcher",
+      "category": "support",
+      "description": "Fires a EMS mortar round in the aimed direction. 20 charges and a 15-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.hive",
+      "name": "G-833 Hive Seeker Carousel",
+      "category": "support",
+      "description": "Unavailable while the Seeker launch experiment is on hold."
+    },
+    {
+      "id": "somethinglurks.utility.bulwark",
+      "name": "Bulwark - External Appliqué Armor",
+      "category": "auxiliary",
+      "description": "Lightweight, but heavy external up-armoring package. +50% integrity and +1 armor to the hull, all damage zones, and both arms."
+    },
+    {
+      "id": "somethinglurks.utility.packhorse",
+      "name": "Packhorse - Reserve Ammunition Expansion",
+      "category": "auxiliary",
+      "description": "External reserve ammunition carrier. +50% built-in reserve reloads or +1 spare reload for compatible magazine weapons."
+    },
+    {
+      "id": "somethinglurks.utility.arctic",
+      "name": "Artic - Secondary Thermal Radiator",
+      "category": "auxiliary",
+      "description": "External supplimentary reactor radiator. Increases passive heat dissipation by 80%."
+    },
+    {
+      "id": "somethinglurks.utility.caretaker",
+      "name": "Caretaker - Emergency Damage Control",
+      "category": "auxiliary",
+      "description": "Autonomous emergency hull repair system. After 20 seconds without hull damage, repairs 1% hull per second, with a 50% total hull reserve."
+    },
+    {
+      "id": "somethinglurks.utility.watchman",
+      "name": "Huntsman Radar Array",
+      "category": "auxiliary",
+      "description": "Advanced Long-range Guidance System.  +75% lock range and up to one second faster lock acquisition."
+    },
+    {
+      "id": "somethinglurks.utility.mule",
+      "name": "External Fuel Tank",
+      "category": "auxiliary",
+      "description": "Externally mounted fuel tank. x2 Fuel Capacity."
+    },
+    {
+      "id": "somethinglurks.utility.seer",
+      "name": "SEER - Panopticon Threat Sensor Suite",
+      "category": "auxiliary",
+      "description": "Marks up to ten hostiles within 150 m, line of sight not required. Heavies are prioritized and marked separately."
+    },
+    {
+      "id": "somethinglurks.utility.shepherd",
+      "name": "Shepherd - Directed/Emergency Concealment Launcher",
+      "category": "auxiliary",
+      "description": "Fires an aimed smoke grenade when activated and automatically deploys smoke after a single hit removes 15% of maximum hull. 15-second cooldown."
+    },
+    {
+      "id": "somethinglurks.utility.reactor-coolant-reserve",
+      "name": "Reactor Coolant Reserves",
+      "category": "support",
+      "description": "Internal tanks that contain 100 units of reactor coolant. Hold to quickly purge 5 Heat per coolant unit."
+    },
+    {
+      "id": "somethinglurks.utility.relay-shield",
+      "name": "FX-12 Mounted Shield (NOT FUNCTIONAL)",
+      "category": "auxiliary",
+      "description": "WIP. Not functional yet."
+    },
+    {
+      "id": "somethinglurks.utility.doghouse",
+      "name": "Doghouse (NOT FUNCTIONAL)",
+      "category": "auxiliary",
+      "description": "WIP. Not functional yet."
+    }
+  ],
+  "reactors": [
+    {
+      "id": "somethinglurks.reactor.standard",
+      "name": "MGR-45 Standard",
+      "description": "General-Purpose Reactor / Stock. The standard Morgunson Arsenal powerplant. No stat modifiers.",
+      "stats": {
+        "heat_capacity": 100,
+        "heat_dissipation": 12.5,
+        "cooling_delay": 1.5,
+        "fuel_capacity": 100,
+        "fuel_recharge": 12.5,
+        "fuel_recharge_delay": 1.25,
+        "overheat_recovery_fraction": 0.5
+      }
+    },
+    {
+      "id": "somethinglurks.reactor.speed-of-liberty",
+      "name": "MGR-71 Speed of Liberty",
+      "description": "High-Output Mobility. +25% movement, +15% turn speed, +30% heat generation, -20% cooling."
+    },
+    {
+      "id": "somethinglurks.reactor.thermal-cycler",
+      "name": "ETC-9 Experimental Thermal Cycler",
+      "description": "Advanced Thermal Management. +60% cooling, +25% heat capacity, -10% movement."
+    },
+    {
+      "id": "somethinglurks.reactor.ironheart",
+      "name": "MGR-90 Ironheart",
+      "description": "Heavy-Duty. -25% heat generation, +50% heat capacity, -20% movement, -10% turn speed, +15% core health."
+    },
+    {
+      "id": "somethinglurks.reactor.prometheus",
+      "name": "XGR-13 Prometheus",
+      "description": "Experimental Overcharged. +15% turn speed, +60% heat, -15% core HP. Can sprint while overheated. Hellbomb detonation on destruction or after 10 s overheated. Countdown clears below 98% heat."
+    },
+    {
+      "id": "somethinglurks.reactor.endurance",
+      "name": "MGR-28 Endurance",
+      "description": "High-Efficiency. -30% utility cooldown, -25% heat generation, +10% heat capacity, -10% movement and turn speed."
+    },
+    {
+      "id": "somethinglurks.reactor.thunderbolt",
+      "name": "CPR-62 Thunderbolt",
+      "description": "Capacitor-Assisted Pulse. +10% weapon fire rate, -20% utility cooldown, -25% cooling, -30% heat capacity."
+    },
+    {
+      "id": "somethinglurks.reactor.unyielding",
+      "name": "MGR-77 Unyielding",
+      "description": "Redundant-Core. +25% heat capacity, +15% core, module and arm health. -15% movement and turn speed."
+    },
+    {
+      "id": "somethinglurks.reactor.fuel-cycler",
+      "name": "FRR-18 Fuel-Cycle Reactor",
+      "description": "Fuel System Augmentation. +50% fuel capacity and regeneration. -25% heat capacity and dissipation."
+    }
+  ]
+}
