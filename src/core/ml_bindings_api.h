@@ -1,0 +1,11 @@
+#ifndef EXOLAB_BINDINGS_API_H
+#define EXOLAB_BINDINGS_API_H
+typedef enum MlBinding {
+ ML_BIND_MENU, ML_BIND_SPRINT, ML_BIND_JETS, ML_BIND_TERTIARY,
+ ML_BIND_SUPPORT, ML_BIND_AUXILIARY, ML_BIND_HORN,
+ ML_BIND_OPTICS, ML_BIND_ARM_LEFT_SECONDARY, ML_BIND_ARM_RIGHT_SECONDARY, ML_BIND_COUNT
+} MlBinding;
+unsigned exolab_pad_move(void);
+HF_MOD_EXPORT int exolab_binding_down(unsigned binding);
+#endif
+

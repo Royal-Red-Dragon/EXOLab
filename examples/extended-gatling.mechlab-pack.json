@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "pack_id": "somethinglurks.exolab-arsenal-demo",
+  "display_name": "EXOLab External Arsenal Demo",
+  "version": "1.0.0",
+  "description": "Independent right-arm Gatling clone used to test the native extension API.",
+  "frames": [],
+  "weapons": [
+    {
+      "id": "somethinglurks.weapon.extended-gatling-right",
+      "name": "MGX-45 Extended Gatling / Right",
+      "description": "Test independent Gatling arm: private magazine increased to 1,500 rounds. Shares the stock Patriot Gatling model and firing behaviour.",
+      "supported_positions": [
+        "right_arm"
+      ]
+    }
+  ],
+  "passives": [],
+  "utilities": []
+}

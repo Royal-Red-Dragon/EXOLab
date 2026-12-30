@@ -1,0 +1,85 @@
+EXOLab 0.14.252   |   Host tuning and paired weapons test build
+Requires a full 0.14.250 installation and HellForge SDK 20, game build 25480438.
+Close the game. Back up the current mod and extract this overlay into the
+EXOLab folder containing mechlab.dll. Use the same version on all peers.
+
+CONTROLLER
+Use one XInput controller or a controller exposed as XInput by Steam Input.
+Near a ship terminal press A. Move the pointer with the left stick, scroll
+with the right stick or D-pad up/down, select with A, back out with B.
+Select the loadout name to edit it. Cycle characters with the D-pad, add
+with A, erase with X, finish with Y. See Controller Help on the main screen.
+
+Left stick click   Sprint
+A                  Jump jets/chin gun B                   Horn
+LB / RB            Support / auxiliary utility
+D-pad left/right   Arm secondary functions
+D-pad up/down      Camera or scope zoom
+X                  Reload             Y                   Optics
+LT / RT            Left/right trigger tracking for EXOLab weapon logic
+RT                 Hold for crate resupply
+
+The game still owns movement, aiming and native weapon fire. EXOLab reads
+the first connected XInput pad alongside keyboard/mouse. Native bindings
+may overlap. Avoid mapping a button to both a simulated keyboard key and
+a separate controller action. Controller mappings are fixed in this build.
+
+EDITING
+The HellForge editor uses the four existing deployment pages as templates.
+P1   Scout primary chassis, Patriot left rockets and right Gatling
+P2   Assault primary chassis, mirrored Patriot rockets and Gatling
+P3   Breakthrough left shield and right flak cannon
+P4   Emancipator left and right autocannon
+These mappings are fixed, independent of the pilot assigned to the card.
+Only fields HellForge can map onto owned records appear. Check actual
+page contents in game. A primary chassis edit may not cover pool variants.
+
+For modular items open EXOLab > Settings > Equipment Editor.
+Select a category and entry. Scroll the left list or use Previous and Next.
+Gold bars mark changes. Percentages multiply supported values in 5 point
+steps from 50 to 150 percent. Armor adjusts by up to two classes, with the
+existing class 6 cap. Reset Item or Reset All affects the pending edit.
+Save Tuning and restart. Cancel discards unsaved changes.
+Frame and non-weapon entries apply modifiers while equipped. The 25
+built-in weapon pairs have one entry per weapon. Ammo, damage, health and
+other supported settings apply to either mount. Ammo counters, reloading,
+mode switches, aim and firing remain independent. If old settings differ,
+the left entry wins. A right-only edit carries over. Third-party IDs keep
+their own settings. Some scripted and indirect damage lacks editable fields.
+
+CO-OP
+The host's startup tuning overrides EXOLab tuning for guests. The Equipment
+Editor shows the host copy read-only. While waiting, clients use defaults.
+Returning to solo or becoming host restores the personal startup copy.
+Loadouts, controls and cosmetic preferences remain personal. Save edits
+and restart before forming the lobby. All players should run this build.
+Personal tuning is stored separately from profiles at
+%LOCALAPPDATA%\SomethingLurks\MechLab\exolab-tuning-v1.bin
+
+For direct HellForge edits EXOLab mirrors common private fields on the
+mapped weapons (health, constitution, armor, magazine/round counts, fire
+rates and spread) and primary chassis (health, constitution, armor, turn
+speed) where available. This applies to live records, not editor files.
+If both sides have conflicting explicit edits the left wins per field.
+For remaining HellForge-only fields enable HellForge host stats sharing.
+Native edits apply aboard ship before deployment. A mid-mission join or
+host migration can leave existing entities on earlier native stats until
+the next ship refresh and fresh deployment. Avoid changing the same field
+in both editors. HellForge values are applied before EXOLab multipliers.
+
+FIRST TESTS
+1. With default settings change only vanilla Breakthrough shield health.
+   Check both EXOLab shields remain available at 800 base HP.
+2. In EXOLab set shield integrity to 125% on host and 75% on guest. Save
+   and restart both. Use Scout without health bonuses and two shields.
+   Confirm 1000 HP on both sides under host tuning. Leave the lobby and
+   verify the guest has 600 HP again. Check personal file remains unchanged.
+3. Repeat with a default host. Reverse hosts, test a late join and check
+   the Equipment Editor status. Capture EXOLAB TUNING log lines on failure.
+4. Reset EXOLab tuning. Change only the private P3 shield HP in HellForge,
+   restart and compare both sides on new Scouts. Check vanilla is untouched.
+5. Verify terminal, deploy, dual Carronade mode switching, AMC scope zoom,
+   optics and chin gun. Left Alt and right stick click should have no
+   EXOLab camera action. Test replacement hulls and swapping seats.
+
+Rollback by restoring the backup. Leave profiles.json intact.

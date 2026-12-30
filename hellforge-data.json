@@ -1,0 +1,4234 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "somethinglurks/scout031/stock_jet_banks",
+      "load": "session",
+      "resources": [
+        {
+          "type": "wwise_bank",
+          "include": [
+            "content/audio/stratagem_hoverpack",
+            "content/audio/stratagems_jump_pack",
+            "content/audio/stratagems_mini_silo",
+            "0x2603d6a9cd4191c9",
+            "0x4ee1c21b8954f9e3"
+          ]
+        },
+        {
+          "type": "wwise_dep",
+          "include": [
+            "content/audio/stratagem_hoverpack",
+            "content/audio/stratagems_jump_pack",
+            "content/audio/stratagems_mini_silo",
+            "0x2603d6a9cd4191c9",
+            "0x4ee1c21b8954f9e3"
+          ]
+        },
+        {
+          "type": "wwise_stream",
+          "include": [
+            "0x0454b9e8d4525d6c",
+            "0x0fc7d214b569b77e",
+            "0x215a6c96c6f732ea",
+            "0xbf368a95bf2f6274",
+            "0xfee83705112c8779"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/scout031/stock_jet_particles",
+      "load": "session",
+      "resources": [
+        {
+          "type": "particles",
+          "include": [
+            "0x1d5b667c928cac38",
+            "0x9b998b615570591d",
+            "0xa4bd1ec9a1eb0741"
+          ]
+        },
+        {
+          "type": "material",
+          "include": [
+            "0x47998f3545841dc1",
+            "0x4fc4064d535a483d",
+            "0x664e22b21865ac10",
+            "0x7a480613d699b647",
+            "0x7b91b8d6c92cf72a",
+            "0x9e6e861e2e6539d1",
+            "0xae8b183ca7618348",
+            "0xb393f3b671adb182",
+            "0xbe2862c3ac0efef8",
+            "0xcd282ae55845a18c",
+            "0xdae29ecd4a01bff2",
+            "0xedc0f0830c22ff1a"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x0a0a7233a1392528",
+            "0x2cc7dec95906aad0",
+            "0x309a0e2e23ab75bc",
+            "0x84efd41acb9f41e7",
+            "0x8792f68a0e5e4cd7",
+            "0x8e8a2a6a7e7be6b9",
+            "0x9e694613f9924e6d",
+            "0xad8c301591e69c42",
+            "0xe4e453a26fb55d71",
+            "0xe66f86b8db7bc6c0",
+            "0xe7e9ec40a4ea4e5d",
+            "0xf423260be468ede1"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/scout031/heat_alert_package",
+      "load": "session",
+      "resources": [
+        {
+          "name": "somethinglurks/scout031/heat_alert_bank",
+          "sounds": [
+            {
+              "event": "somethinglurks_scout_heat_warning_pulse",
+              "wav": "sounds/heat_warning_pulse.wav",
+              "gain": 10
+            },
+            {
+              "event": "somethinglurks_scout_heat_sizzle_pulse",
+              "wav": "sounds/heat_sizzle_pulse.wav",
+              "gain": 10
+            }
+          ],
+          "mixer_bank": "content/audio/wep_cr1_adjudicator",
+          "mixer": "0x2D200575"
+        }
+      ]
+    },
+    {
+      "archives": [
+        "007e093ca718ca1a"
+      ],
+      "resources": [
+        {
+          "name": "somethinglurks/exolab/icons/deploy",
+          "icon": "images/exolab_stratagem.png"
+        },
+        {
+          "name": "somethinglurks/exolab/icons/deploy_scout",
+          "icon": "images/exolab_stratagem_scout_frame.png"
+        },
+        {
+          "name": "somethinglurks/exolab/icons/deploy_soldier",
+          "icon": "images/exolab_stratagem_patriot-default_frame.png"
+        },
+        {
+          "name": "somethinglurks/exolab/icons/deploy_assault",
+          "icon": "images/exolab_stratagem_assault_frame.png"
+        },
+        {
+          "name": "somethinglurks/vehicle_resupply_pod/icon",
+          "icon": "images/exolab_vehicle_resupply.png"
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/rrp/glb_assets",
+      "load": "session",
+      "resources": [
+        {
+          "type": "material",
+          "include": [
+            "0x5990E5EFBCA8AE21",
+            "0x1FBA4BE609DF5F69",
+            "0x84B327056BAF1C6D"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x7AC0A9CA7C966370",
+            "0x7DB10F0A89343DC7",
+            "0xF37A4E756300AB32",
+            "0x8E974EC3FB82BD51",
+            "0x587EB2F43F43633B",
+            "0x9E4242768D37E983"
+          ]
+        },
+        {
+          "model": "models/service_arm.glb",
+          "name": "somethinglurks/exolab/rrp/glb_service_arm",
+          "materials": {
+            "2286223212224143209": "0x1fba4be609df5f69"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/hmg/drumbeat_materials",
+      "load": "session",
+      "resources": [
+        {
+          "type": "material",
+          "include": [
+            "0xc50fa9c9ac20d5a6",
+            "0x7f98d17ebc5f4757",
+            "0x53358f9045138db2",
+            "0xddaa95e612f4468f"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x29b6d94cf227c6d7",
+            "0x6c1dac34c1e17de4",
+            "0x74c190e4092513d5",
+            "0x63966d59984eef53",
+            "0xb5370826f862c96c",
+            "0xf37a4e756300ab32",
+            "0x17c4075f57e4211a",
+            "0x38ea91a61d274bee",
+            "0x79588351561116ca",
+            "0x7ac0a9ca7c966370",
+            "0x7db10f0a89343dc7",
+            "0xbfefc8b1b381a00f",
+            "0xcf0cc31b981786c9",
+            "0xd1c943c12a564150",
+            "0xd8aa88a9151b4ed8",
+            "0xdb7f3799276957b6",
+            "0xe21128ca48e27a13",
+            "0xf8b2508e99fb9f28",
+            "0x9a0bb5226e356238",
+            "0x0e802945ae642830",
+            "0xba1ee85a778d6e2f",
+            "0xed2c4d647affa19e"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/assault/chin_gun_assets",
+      "load": "session",
+      "resources": [
+        {
+          "texture": "textures/blank_decal_sheet.png",
+          "name": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x17c4075f57e4211a",
+            "0x79588351561116ca",
+            "0x7b3e68f1837b5730",
+            "0x7db10f0a89343dc7",
+            "0xbfefc8b1b381a00f",
+            "0xcf0cc31b981786c9",
+            "0xe21128ca48e27a13",
+            "0xf37a4e756300ab32",
+            "0xf8b2508e99fb9f28"
+          ]
+        },
+        {
+          "texture": "textures/chin_gun_surface.png",
+          "name": "somethinglurks/exolab/assault/chin_gun/surface",
+          "format": "bc3"
+        },
+        {
+          "texture": [
+            "textures/chin_gun_zone0.png",
+            "textures/chin_gun_zone1.png"
+          ],
+          "name": "somethinglurks/exolab/assault/chin_gun/zone",
+          "format": "rgba8"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.6274999976158142,
+                0.6274999976158142,
+                0.6274999976158142
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_0_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_1_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_2_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_3_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.9607999920845032,
+                0.9685999751091003,
+                0.3882000148296356
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_4_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.3882000148296356,
+                0.3528999984264374,
+                0.21960000693798065
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_5_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_6_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_6",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_6_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_7_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8744999766349792,
+                0.7961000204086304,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_7",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_7_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_8_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803999781608582,
+                0.49410000443458557,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_8",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_8_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_9_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_9",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_9_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_10_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/chin_gun/palette_10",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/chin_gun/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/chin_gun/zone",
+            "material_lut": "somethinglurks/exolab/assault/chin_gun/palette_10_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/chin_gun/blank_decal_sheet"
+          }
+        },
+        {
+          "model": "models/chin_gun.glb",
+          "name": "somethinglurks/exolab/assault/chin_gun",
+          "materials": {
+            "Level_10": "somethinglurks/exolab/assault/chin_gun/palette_0",
+            "Level_1": "somethinglurks/exolab/assault/chin_gun/palette_1",
+            "Level_4": "somethinglurks/exolab/assault/chin_gun/palette_2",
+            "Level_3": "somethinglurks/exolab/assault/chin_gun/palette_3",
+            "Level_9": "somethinglurks/exolab/assault/chin_gun/palette_4",
+            "Level_2": "somethinglurks/exolab/assault/chin_gun/palette_5",
+            "Level_7": "somethinglurks/exolab/assault/chin_gun/palette_6",
+            "Level_12": "somethinglurks/exolab/assault/chin_gun/palette_7",
+            "Level_8": "somethinglurks/exolab/assault/chin_gun/palette_8",
+            "cylinder_meshSG": "somethinglurks/exolab/assault/chin_gun/palette_9",
+            "cylinder_005_meshSG": "somethinglurks/exolab/assault/chin_gun/palette_10"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/scout/visuals",
+      "load": "session",
+      "resources": [
+        {
+          "texture": "textures/blank_decal_sheet.png",
+          "name": "somethinglurks/exolab/scout/visuals/blank_decal_sheet",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x17c4075f57e4211a",
+            "0x79588351561116ca",
+            "0x7b3e68f1837b5730",
+            "0x7db10f0a89343dc7",
+            "0xbfefc8b1b381a00f",
+            "0xcf0cc31b981786c9",
+            "0xe21128ca48e27a13",
+            "0xf37a4e756300ab32",
+            "0xf8b2508e99fb9f28"
+          ]
+        },
+        {
+          "texture": "textures/scout_surface.png",
+          "name": "somethinglurks/exolab/scout/visuals/surface",
+          "format": "bc3"
+        },
+        {
+          "texture": [
+            "textures/scout_zone0.png",
+            "textures/scout_zone1.png"
+          ],
+          "name": "somethinglurks/exolab/scout/visuals/zone",
+          "format": "rgba8"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_0_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_1_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_2_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_3_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_4_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_5_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_6_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_6",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_6_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_7_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_7",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_7_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_8_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_8",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_8_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_9_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_9",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_9_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_10_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15294118225574493,
+                0.15294118225574493,
+                0.15294118225574493
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_10",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_10_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_11_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568627506494522,
+                0.15294118225574493,
+                0.15294118225574493
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_11",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_11_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_12_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.772549033164978,
+                1,
+                0.0235294122248888
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_12",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_12_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_13_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.6274510025978088,
+                0.48627451062202454,
+                0.3490196168422699
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_13",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_13_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_14_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.2862745225429535,
+                0.25882354378700256,
+                0.16862745583057404
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_14",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_14_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_15_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_15",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_15_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_16_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.09803921729326248,
+                0.09803921729326248,
+                0.09803921729326248
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_16",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_16_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_17_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_17",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_17_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_18_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_18",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_18_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_19_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_19",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_19_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_20_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_20",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_20_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_21_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_21",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_21_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_22_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_22",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_22_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_23_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_23",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_23_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_24_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_24",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_24_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_25_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_25",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_25_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_26_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_26",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_26_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_27_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_27",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_27_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_28_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_28",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_28_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_29_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/chassis/palette_29",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/chassis/palette_29_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "model": "models/scout_chassis.glb",
+          "name": "somethinglurks/exolab/scout/visuals/chassis",
+          "materials": {
+            "chassis_0": "somethinglurks/exolab/scout/visuals/chassis/palette_0",
+            "chassis_1": "somethinglurks/exolab/scout/visuals/chassis/palette_1",
+            "chassis_2": "somethinglurks/exolab/scout/visuals/chassis/palette_2",
+            "chassis_3": "somethinglurks/exolab/scout/visuals/chassis/palette_3",
+            "chassis_4": "somethinglurks/exolab/scout/visuals/chassis/palette_4",
+            "chassis_5": "somethinglurks/exolab/scout/visuals/chassis/palette_5",
+            "chassis_6": "somethinglurks/exolab/scout/visuals/chassis/palette_6",
+            "chassis_7": "somethinglurks/exolab/scout/visuals/chassis/palette_7",
+            "chassis_8": "somethinglurks/exolab/scout/visuals/chassis/palette_8",
+            "chassis_9": "somethinglurks/exolab/scout/visuals/chassis/palette_9",
+            "chassis_10": "somethinglurks/exolab/scout/visuals/chassis/palette_10",
+            "chassis_11": "somethinglurks/exolab/scout/visuals/chassis/palette_11",
+            "chassis_12": "somethinglurks/exolab/scout/visuals/chassis/palette_12",
+            "chassis_13": "somethinglurks/exolab/scout/visuals/chassis/palette_13",
+            "chassis_14": "somethinglurks/exolab/scout/visuals/chassis/palette_14",
+            "chassis_15": "somethinglurks/exolab/scout/visuals/chassis/palette_15",
+            "chassis_16": "somethinglurks/exolab/scout/visuals/chassis/palette_16",
+            "chassis_17": "somethinglurks/exolab/scout/visuals/chassis/palette_17",
+            "chassis_18": "somethinglurks/exolab/scout/visuals/chassis/palette_18",
+            "chassis_19": "somethinglurks/exolab/scout/visuals/chassis/palette_19",
+            "chassis_20": "somethinglurks/exolab/scout/visuals/chassis/palette_20",
+            "chassis_21": "somethinglurks/exolab/scout/visuals/chassis/palette_21",
+            "chassis_22": "somethinglurks/exolab/scout/visuals/chassis/palette_22",
+            "chassis_23": "somethinglurks/exolab/scout/visuals/chassis/palette_23",
+            "chassis_24": "somethinglurks/exolab/scout/visuals/chassis/palette_24",
+            "chassis_25": "somethinglurks/exolab/scout/visuals/chassis/palette_25",
+            "chassis_26": "somethinglurks/exolab/scout/visuals/chassis/palette_26",
+            "chassis_27": "somethinglurks/exolab/scout/visuals/chassis/palette_27",
+            "chassis_28": "somethinglurks/exolab/scout/visuals/chassis/palette_28",
+            "chassis_29": "somethinglurks/exolab/scout/visuals/chassis/palette_29"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/left_knee/palette_0_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/left_knee/palette_1_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee/palette_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/left_knee/palette_2_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "model": "models/scout_left_knee.glb",
+          "name": "somethinglurks/exolab/scout/visuals/left_knee",
+          "materials": {
+            "left_knee_0": "somethinglurks/exolab/scout/visuals/left_knee/palette_0",
+            "left_knee_1": "somethinglurks/exolab/scout/visuals/left_knee/palette_1",
+            "left_knee_2": "somethinglurks/exolab/scout/visuals/left_knee/palette_2"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/right_knee/palette_0_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/right_knee/palette_1_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee/palette_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/scout/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/scout/visuals/zone",
+            "material_lut": "somethinglurks/exolab/scout/visuals/right_knee/palette_2_lut",
+            "decal_sheet": "somethinglurks/exolab/scout/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "model": "models/scout_right_knee.glb",
+          "name": "somethinglurks/exolab/scout/visuals/right_knee",
+          "materials": {
+            "right_knee_0": "somethinglurks/exolab/scout/visuals/right_knee/palette_0",
+            "right_knee_1": "somethinglurks/exolab/scout/visuals/right_knee/palette_1",
+            "right_knee_2": "somethinglurks/exolab/scout/visuals/right_knee/palette_2"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/assault/visuals",
+      "load": "session",
+      "resources": [
+        {
+          "type": "texture",
+          "include": [
+            "0x17c4075f57e4211a",
+            "0x79588351561116ca",
+            "0x7b3e68f1837b5730",
+            "0x7db10f0a89343dc7",
+            "0xbfefc8b1b381a00f",
+            "0xcf0cc31b981786c9",
+            "0xe21128ca48e27a13",
+            "0xf37a4e756300ab32",
+            "0xf8b2508e99fb9f28"
+          ]
+        },
+        {
+          "texture": "textures/scout_surface.png",
+          "name": "somethinglurks/exolab/assault/visuals/surface",
+          "format": "bc3"
+        },
+        {
+          "texture": [
+            "textures/scout_zone0.png",
+            "textures/scout_zone1.png"
+          ],
+          "name": "somethinglurks/exolab/assault/visuals/zone",
+          "format": "rgba8"
+        },
+        {
+          "texture": "textures/blank_decal_sheet.png",
+          "name": "somethinglurks/exolab/assault/visuals/blank_decal_sheet",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_0_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_1_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_2_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_3_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_4_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.16367343068122864,
+                0.04889599606394768,
+                0.19099999964237213
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_5_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_6_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_6",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_6_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_7_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.27799999713897705,
+                0.17022272944450378,
+                0.04448000714182854
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_7",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_7_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_8_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_8",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_8_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_9_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_9",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_9_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_10_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.14348936080932617,
+                0.048767995089292526,
+                0.2540000081062317
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_10",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_10_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_11_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.05639200285077095,
+                0.0725143551826477,
+                0.26600000262260437
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_11",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_11_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_12_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.5046746730804443,
+                0.29803499579429626,
+                0.8949999809265137
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_12",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_12_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_13_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                0.5764709711074829,
+                0.02352900058031082
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_13",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_13_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_14_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_14",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_14_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_15_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_15",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_15_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_16_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_16",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_16_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_17_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_17",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_17_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_18_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_18",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_18_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_19_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_19",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_19_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_20_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_20",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_20_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_21_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_21",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_21_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_22_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_22",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_22_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_23_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_23",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_23_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_24_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_24",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_24_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_25_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_25",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_25_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_26_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                0.4169999957084656,
+                0.5963891744613647
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_26",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_26_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_27_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_27",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_27_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_28_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_28",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_28_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_29_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_29",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_29_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_30_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_30",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_30_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_31_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_31",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_31_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_32_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_32",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_32_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_33_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.2195221185684204,
+                0,
+                0.0009103548945859075
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_33",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_33_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_34_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_34",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_34_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_35_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.43140000104904175,
+                0.43140000104904175,
+                0.43140000104904175
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_35",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_35_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_36_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_36",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_36_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_37_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.756862998008728,
+                0.756862998008728,
+                0.756862998008728
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_37",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_37_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_38_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_38",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_38_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_39_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_39",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_39_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_40_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_40",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_40_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/assault/visuals/palette_41_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/assault/visuals/palette_41",
+          "textures": {
+            "base_data": "somethinglurks/exolab/assault/visuals/surface",
+            "id_masks_array": "somethinglurks/exolab/assault/visuals/zone",
+            "material_lut": "somethinglurks/exolab/assault/visuals/palette_41_lut",
+            "decal_sheet": "somethinglurks/exolab/assault/visuals/blank_decal_sheet"
+          }
+        },
+        {
+          "model": "models/assault_chassis.glb",
+          "name": "somethinglurks/exolab/assault/visuals/chassis",
+          "materials": {
+            "assault_0": "somethinglurks/exolab/assault/visuals/palette_0",
+            "assault_1": "somethinglurks/exolab/assault/visuals/palette_1",
+            "assault_2": "somethinglurks/exolab/assault/visuals/palette_2",
+            "assault_3": "somethinglurks/exolab/assault/visuals/palette_3",
+            "assault_4": "somethinglurks/exolab/assault/visuals/palette_4",
+            "assault_5": "somethinglurks/exolab/assault/visuals/palette_5",
+            "assault_6": "somethinglurks/exolab/assault/visuals/palette_6",
+            "assault_7": "somethinglurks/exolab/assault/visuals/palette_7",
+            "assault_8": "somethinglurks/exolab/assault/visuals/palette_8",
+            "assault_9": "somethinglurks/exolab/assault/visuals/palette_9",
+            "assault_10": "somethinglurks/exolab/assault/visuals/palette_10",
+            "assault_11": "somethinglurks/exolab/assault/visuals/palette_11",
+            "assault_12": "somethinglurks/exolab/assault/visuals/palette_12",
+            "assault_13": "somethinglurks/exolab/assault/visuals/palette_13",
+            "assault_14": "somethinglurks/exolab/assault/visuals/palette_14",
+            "assault_15": "somethinglurks/exolab/assault/visuals/palette_15",
+            "assault_16": "somethinglurks/exolab/assault/visuals/palette_16",
+            "assault_17": "somethinglurks/exolab/assault/visuals/palette_17",
+            "assault_18": "somethinglurks/exolab/assault/visuals/palette_18",
+            "assault_19": "somethinglurks/exolab/assault/visuals/palette_19",
+            "assault_20": "somethinglurks/exolab/assault/visuals/palette_20",
+            "assault_21": "somethinglurks/exolab/assault/visuals/palette_21",
+            "assault_22": "somethinglurks/exolab/assault/visuals/palette_22",
+            "assault_23": "somethinglurks/exolab/assault/visuals/palette_23",
+            "assault_24": "somethinglurks/exolab/assault/visuals/palette_24",
+            "assault_25": "somethinglurks/exolab/assault/visuals/palette_25",
+            "assault_26": "somethinglurks/exolab/assault/visuals/palette_26",
+            "assault_27": "somethinglurks/exolab/assault/visuals/palette_27",
+            "assault_28": "somethinglurks/exolab/assault/visuals/palette_28",
+            "assault_29": "somethinglurks/exolab/assault/visuals/palette_29",
+            "assault_30": "somethinglurks/exolab/assault/visuals/palette_30",
+            "assault_31": "somethinglurks/exolab/assault/visuals/palette_31",
+            "assault_32": "somethinglurks/exolab/assault/visuals/palette_32",
+            "assault_33": "somethinglurks/exolab/assault/visuals/palette_33",
+            "assault_34": "somethinglurks/exolab/assault/visuals/palette_34",
+            "assault_35": "somethinglurks/exolab/assault/visuals/palette_35",
+            "assault_36": "somethinglurks/exolab/assault/visuals/palette_36",
+            "assault_37": "somethinglurks/exolab/assault/visuals/palette_37",
+            "assault_38": "somethinglurks/exolab/assault/visuals/palette_38",
+            "assault_39": "somethinglurks/exolab/assault/visuals/palette_39",
+            "assault_40": "somethinglurks/exolab/assault/visuals/palette_40",
+            "assault_41": "somethinglurks/exolab/assault/visuals/palette_41"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/utility_models",
+      "load": "session",
+      "resources": [
+        {
+          "type": "texture",
+          "include": [
+            "0x17c4075f57e4211a",
+            "0x79588351561116ca",
+            "0x7b3e68f1837b5730",
+            "0x7db10f0a89343dc7",
+            "0xbfefc8b1b381a00f",
+            "0xcf0cc31b981786c9",
+            "0xe21128ca48e27a13",
+            "0xf37a4e756300ab32",
+            "0xf8b2508e99fb9f28"
+          ]
+        },
+        {
+          "texture": "textures/blank_decal_sheet.png",
+          "name": "somethinglurks/exolab/utility_models/blank",
+          "format": "bc3"
+        },
+        {
+          "texture": [
+            "textures/chin_gun_zone0.png",
+            "textures/chin_gun_zone1.png"
+          ],
+          "name": "somethinglurks/exolab/utility_models/zone",
+          "format": "rgba8"
+        },
+        {
+          "texture": "textures/chin_gun_surface.png",
+          "name": "somethinglurks/exolab/utility_models/surface",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_launcher/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568627506494522,
+                0.15294118225574493,
+                0.15294118225574493
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_launcher/material_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "texture": "textures/utility_launcher_2.png",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/surface_2",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher/material_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/utility_launcher/surface_2",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_launcher/material_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_launcher.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_launcher",
+          "materials": {
+            "Level_2.001": "somethinglurks/exolab/utility_models/utility_launcher/material_0",
+            "Level 7": "somethinglurks/exolab/utility_models/utility_launcher/material_1",
+            "Level_1.001": "somethinglurks/exolab/utility_models/utility_launcher/material_2"
+          }
+        },
+        {
+          "model": "models/utility_hive.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_hive",
+          "materials": {
+            "Level_1.002": "somethinglurks/exolab/utility_models/utility_launcher/material_2",
+            "Level_3.002": "somethinglurks/exolab/utility_models/utility_launcher/material_0",
+            "Level_2.002": "somethinglurks/exolab/utility_models/utility_launcher/material_1"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.5176470279693604,
+                0.5176470279693604,
+                0.5176470279693604
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_3_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                0.5764709711074829,
+                0.02352900058031082
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_4_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_5_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_6_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_6",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_6_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_7_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_7",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_7_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_8_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_8",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_8_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_9_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_9",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_9_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_10_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_10",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_10_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_11_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_seer/material_11",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_seer/material_11_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_seer.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_seer",
+          "materials": {
+            "Level_1.006": "somethinglurks/exolab/utility_models/utility_seer/material_0",
+            "Level_1.013": "somethinglurks/exolab/utility_models/utility_seer/material_1",
+            "Level_3.013": "somethinglurks/exolab/utility_models/utility_seer/material_2",
+            "Level_7.003": "somethinglurks/exolab/utility_models/utility_seer/material_3",
+            "Level_5.006": "somethinglurks/exolab/utility_models/utility_seer/material_4",
+            "Level_2.014": "somethinglurks/exolab/utility_models/utility_seer/material_5",
+            "Level_2.004": "somethinglurks/exolab/utility_models/utility_seer/material_6",
+            "Level_4.003": "somethinglurks/exolab/utility_models/utility_seer/material_7",
+            "Level_1.003": "somethinglurks/exolab/utility_models/utility_seer/material_8",
+            "Level_3.003": "somethinglurks/exolab/utility_models/utility_seer/material_9",
+            "Level_5.009": "somethinglurks/exolab/utility_models/utility_seer/material_10",
+            "Level_4.009": "somethinglurks/exolab/utility_models/utility_seer/material_11"
+          }
+        },
+        {
+          "texture": "textures/utility_uplink_0.png",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/surface_0",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/utility_uplink/surface_0",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.800000011920929,
+                0.800000011920929,
+                0.800000011920929
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_3_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_4_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink/material_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_uplink/material_5_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_uplink.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_uplink",
+          "materials": {
+            "Level_1.001": "somethinglurks/exolab/utility_models/utility_uplink/material_0",
+            "Level_3.001": "somethinglurks/exolab/utility_models/utility_uplink/material_1",
+            "Level_5": "somethinglurks/exolab/utility_models/utility_uplink/material_2",
+            "Level_4.001": "somethinglurks/exolab/utility_models/utility_uplink/material_3",
+            "Level_2.007": "somethinglurks/exolab/utility_models/utility_uplink/material_4",
+            "Level_1.007": "somethinglurks/exolab/utility_models/utility_uplink/material_5"
+          }
+        },
+        {
+          "texture": "textures/utility_fuel_tank_0.png",
+          "name": "somethinglurks/exolab/utility_models/utility_fuel_tank/surface_0",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/utility_models/utility_fuel_tank/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/utility_models/utility_fuel_tank/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/utility_fuel_tank/surface_0",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/utility_models/utility_fuel_tank/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_fuel_tank.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_fuel_tank",
+          "materials": {
+            "exolab_fuel_tank_Level_1.001": "somethinglurks/exolab/utility_models/utility_fuel_tank/material_0"
+          }
+        },
+        {
+          "model": "models/utility_huntsman.glb",
+          "name": "somethinglurks/exolab/utility_models/utility_huntsman",
+          "materials": {
+            "Level_1.007": "somethinglurks/exolab/utility_models/utility_uplink/material_5",
+            "Level_2.007": "somethinglurks/exolab/utility_models/utility_uplink/material_4"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/packhorse_utility",
+      "load": "request",
+      "resources": [
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.756862998008728,
+                0.756862998008728,
+                0.756862998008728
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "texture": "textures/exolab_packhorse_2.png",
+          "name": "somethinglurks/exolab/packhorse_utility/material_2_albedo",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/packhorse_utility/material_2_albedo",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_3_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_4_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_5_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.756862998008728,
+                0.756862998008728,
+                0.756862998008728
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_5",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_5_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_6_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.8745099902153015,
+                0.7960780262947083,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_6",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_6_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_7_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_7",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_7_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_8_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.7803919911384583,
+                0.49411800503730774,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_8",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_8_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/packhorse_utility/material_9_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.36078399419784546,
+                0.36078399419784546,
+                0.36078399419784546
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/packhorse_utility/material_9",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/packhorse_utility/material_9_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/exolab_packhorse.glb",
+          "name": "somethinglurks/exolab/packhorse_utility/utility_packhorse",
+          "materials": {
+            "Level_1.010": "somethinglurks/exolab/packhorse_utility/material_0",
+            "Level_3.002": "somethinglurks/exolab/packhorse_utility/material_1",
+            "Level_1.001": "somethinglurks/exolab/packhorse_utility/material_2",
+            "Level_1.002": "somethinglurks/exolab/packhorse_utility/material_3",
+            "Level_2.002": "somethinglurks/exolab/packhorse_utility/material_4",
+            "Level_2.003": "somethinglurks/exolab/packhorse_utility/material_5",
+            "Level_4.003": "somethinglurks/exolab/packhorse_utility/material_6",
+            "Level_1.003": "somethinglurks/exolab/packhorse_utility/material_7",
+            "Level_3.003": "somethinglurks/exolab/packhorse_utility/material_8",
+            "Level_5.003": "somethinglurks/exolab/packhorse_utility/material_9"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/spread_utility",
+      "load": "request",
+      "resources": [
+        {
+          "texture": "textures/exolab_generic_spread_launchers_0.png",
+          "name": "somethinglurks/exolab/spread_utility/material_0_albedo",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/spread_utility/material_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                1,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/spread_utility/material_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/spread_utility/material_0_albedo",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/spread_utility/material_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/spread_utility/material_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15294118225574493,
+                0.15294118225574493,
+                0.15294118225574493
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/spread_utility/material_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/spread_utility/material_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/spread_utility/material_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.6274510025978088,
+                0.6274510025978088,
+                0.6274510025978088
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/spread_utility/material_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/spread_utility/material_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/exolab_generic_spread_launchers.glb",
+          "name": "somethinglurks/exolab/spread_utility/utility_generic_spread_launchers",
+          "materials": {
+            "Level_1.001": "somethinglurks/exolab/spread_utility/material_0",
+            "Level 14": "somethinglurks/exolab/spread_utility/material_1",
+            "Level 20": "somethinglurks/exolab/spread_utility/material_2"
+          }
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/exolab/bulwark_arctic",
+      "load": "session",
+      "resources": [
+        {
+          "texture": "textures/exolab_packhorse_2.png",
+          "name": "somethinglurks/exolab/bulwark_arctic/material_2_albedo",
+          "format": "bc3"
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/bulwark_mat_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/bulwark_mat_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/bulwark_mat_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_bulwark.glb",
+          "name": "somethinglurks/exolab/bulwark_arctic/utility_bulwark",
+          "materials": {
+            "Level_1.002": "somethinglurks/exolab/bulwark_arctic/bulwark_mat_0"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_0_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.28630000352859497,
+                0.2824000120162964,
+                0.2824000120162964
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_0",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/arctic_mat_0_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_1_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.09019599854946136,
+                0.09019599854946136,
+                0.09019599854946136
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_1",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/arctic_mat_1_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_2_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.5176470279693604,
+                0.5176470279693604,
+                0.5176470279693604
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_2",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/arctic_mat_2_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_3_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.15690000355243683,
+                0.15289999544620514,
+                0.15289999544620514
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_3",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/arctic_mat_3_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "type": "texture",
+          "copy": "0xBABD338977FAA2FF",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_4_lut",
+          "lut": {
+            "zonesFrom": 0,
+            "columns": {
+              "0": [
+                0.1568630039691925,
+                0.1529410034418106,
+                0.1529410034418106
+              ]
+            }
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x7F112ACD09A5E523",
+          "name": "somethinglurks/exolab/bulwark_arctic/arctic_mat_4",
+          "textures": {
+            "base_data": "somethinglurks/exolab/utility_models/surface",
+            "id_masks_array": "somethinglurks/exolab/utility_models/zone",
+            "material_lut": "somethinglurks/exolab/bulwark_arctic/arctic_mat_4_lut",
+            "decal_sheet": "somethinglurks/exolab/utility_models/blank"
+          }
+        },
+        {
+          "model": "models/utility_arctic.glb",
+          "name": "somethinglurks/exolab/bulwark_arctic/utility_arctic",
+          "materials": {
+            "Level_2.009": "somethinglurks/exolab/bulwark_arctic/arctic_mat_0",
+            "Level_6.001": "somethinglurks/exolab/bulwark_arctic/arctic_mat_1",
+            "Level_7.001": "somethinglurks/exolab/bulwark_arctic/arctic_mat_2",
+            "Level_1.009": "somethinglurks/exolab/bulwark_arctic/arctic_mat_3",
+            "Level_2.004": "somethinglurks/exolab/bulwark_arctic/arctic_mat_4"
+          }
+        }
+      ]
+    },
+    {
+      "resources": [
+        {
+          "type": "0xa486d4045106165c",
+          "copy": "0x75be82ed8592a6b3",
+          "name": "somethinglurks/exolab/albatross/unit",
+          "replace": [
+            {
+              "from": "0x01076f64ab28c057",
+              "to": "somethinglurks/exolab/albatross/animation/00",
+              "at": [
+                "0x950"
+              ]
+            },
+            {
+              "from": "0x0a557274dafe9d0e",
+              "to": "somethinglurks/exolab/albatross/animation/01",
+              "at": [
+                "0xa70"
+              ]
+            },
+            {
+              "from": "0x1254c501093bfd97",
+              "to": "somethinglurks/exolab/albatross/animation/02",
+              "at": [
+                "0x210"
+              ]
+            },
+            {
+              "from": "0x172336f5f9cdbf1d",
+              "to": "somethinglurks/exolab/albatross/animation/03",
+              "at": [
+                "0x4b0"
+              ]
+            },
+            {
+              "from": "0x2b2751e0ef4faf2c",
+              "to": "somethinglurks/exolab/albatross/animation/04",
+              "at": [
+                "0x1008"
+              ]
+            },
+            {
+              "from": "0x2f3d6d7090ecc2e8",
+              "to": "somethinglurks/exolab/albatross/animation/05",
+              "at": [
+                "0x1870",
+                "0x1e78"
+              ]
+            },
+            {
+              "from": "0x4b156bcbbc984385",
+              "to": "somethinglurks/exolab/albatross/animation/06",
+              "at": [
+                "0x818"
+              ]
+            },
+            {
+              "from": "0x511f84f9fb852d8d",
+              "to": "somethinglurks/exolab/albatross/animation/07",
+              "at": [
+                "0x130"
+              ]
+            },
+            {
+              "from": "0x696f624b02157827",
+              "to": "somethinglurks/exolab/albatross/animation/08",
+              "at": [
+                "0xe00"
+              ]
+            },
+            {
+              "from": "0x87a21ad0a956a07b",
+              "to": "somethinglurks/exolab/albatross/animation/09",
+              "at": [
+                "0xba8"
+              ]
+            },
+            {
+              "from": "0x9d02c509bcdfc3ad",
+              "to": "somethinglurks/exolab/albatross/animation/10",
+              "at": [
+                "0x5e8"
+              ]
+            },
+            {
+              "from": "0xa0887d88003a4fc2",
+              "to": "somethinglurks/exolab/albatross/animation/11",
+              "at": [
+                "0x1308",
+                "0x1440",
+                "0x1578",
+                "0x1c08"
+              ]
+            },
+            {
+              "from": "0xa386f178db77853a",
+              "to": "somethinglurks/exolab/albatross/animation/12",
+              "at": [
+                "0xcc8"
+              ]
+            },
+            {
+              "from": "0xa5bf83ef95cfd2dc",
+              "to": "somethinglurks/exolab/albatross/animation/13",
+              "at": [
+                "0x16b0",
+                "0x1d40"
+              ]
+            },
+            {
+              "from": "0xda14d00ce357979b",
+              "to": "somethinglurks/exolab/albatross/animation/14",
+              "at": [
+                "0x1100"
+              ]
+            },
+            {
+              "from": "0xe3b14ee048bafc84",
+              "to": "somethinglurks/exolab/albatross/animation/15",
+              "at": [
+                "0x300",
+                "0x3c8"
+              ]
+            },
+            {
+              "from": "0xea8f8dd6206c2366",
+              "to": "somethinglurks/exolab/albatross/animation/16",
+              "at": [
+                "0x11d8"
+              ]
+            },
+            {
+              "from": "0xedd567ce66ea429e",
+              "to": "somethinglurks/exolab/albatross/animation/17",
+              "at": [
+                "0x1ad0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "0x5f7203c8f280dab8",
+          "copy": "0x75be82ed8592a6b3",
+          "name": "somethinglurks/exolab/albatross/unit",
+          "replace": [
+            {
+              "from": "0x75be82ed8592a6b3",
+              "to": "somethinglurks/exolab/albatross/unit",
+              "at": [
+                "0x8",
+                "0x38",
+                "0x40"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "0x18dead01056b72e9",
+          "include": [
+            "0x75be82ed8592a6b3"
+          ]
+        }
+      ],
+      "package": "somethinglurks/exolab/albatross/assets",
+      "load": "session"
+    },
+    {
+      "package": "somethinglurks/exolab/doghouse_assets",
+      "load": "request",
+      "resources": [
+        {
+          "model": "doghouse_rover.glb",
+          "name": "somethinglurks/exolab/doghouse_backpack",
+          "materials": {
+            "rover_5d2aa86eab7a721c": "0x5d2aa86eab7a721c",
+            "rover_a8a86785fe45902f": "0xa8a86785fe45902f"
+          }
+        }
+      ]
+    }
+  ,
+    {
+      "package": "somethinglurks/terminal_glb_probe/artwork_assets",
+      "load": "request",
+      "resources": [
+        {
+          "texture": "textures/screen.png",
+          "name": "somethinglurks/terminal_glb_probe/screen_texture",
+          "format": "rgba8"
+        },
+        {
+          "type": "material",
+          "copy": "0xaa43784ff664c0f5",
+          "name": "somethinglurks/terminal_glb_probe/screen_material",
+          "replace": [
+            { "from": "0x4412eaa6fe6a9627", "to": "somethinglurks/terminal_glb_probe/screen_texture", "at": ["0x8c"] }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "somethinglurks/terminal_glb_probe/artwork_unit_assets",
+      "load": "request",
+      "resources": [
+        {
+          "model": "kiosk.glb",
+          "name": "somethinglurks/terminal_glb_probe/artwork_unit",
+          "materials": {
+            "hangar_terminal materials/m_hangar_terminal_stand_01": "0x4a68a658847beed0",
+            "screen 0xaa43784ff664c0f5": "somethinglurks/terminal_glb_probe/screen_material"
+          },
+          "physics": "0xb7faebdee823755b"
+        }
+      ]
+    }
+  ]
+}

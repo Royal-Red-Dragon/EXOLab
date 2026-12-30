@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "recipe": {
+    "size": 7588,
+    "written": 639330595815910349
+  },
+  "literals": {
+    "size": 13541,
+    "written": 639330595683644845
+  },
+  "files": {
+    "data/82dcd83d81a385f3.patch_0": {
+      "size": 28924,
+      "written": 639330595688924449
+    }
+  }
+}
