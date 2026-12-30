@@ -7,6 +7,8 @@ With a diverse selection of components, weapons, and even Exos, Helldivers can t
 
 **DEVELOPMENT BUILD - v0.14.252**
 
+Follow the [installation instructions](INSTALL.md) to assemble the Scout 07 R3 files and restore the shared assets before launching HellForge.
+
 **REQUIREMENTS:**
 - HellForge 0.5.0
 - Bingus Shared Loader
@@ -67,6 +69,9 @@ Default controls are:
 **CHANGE LOG:**
 
 - v0.14.252: **Field Adjustments** (Development)
+	- Reworked the Scout Frame with a slimmer reconnaissance chassis and new leg animations.
+		- Corrected boarding orientation, walking movement, and idle balance. Removed the duplicate knee guards.
+		- Raised the standing pose by 64 cm, added lift and compression to each step, and lowered the pilot another 2 cm.
 	- Added controller support for the EXOLab terminals, loadout naming, and Exosuit functions.
 	- Added the Equipment Editor to the EXOLab Settings menu.
 		- Combined the left and right variants of all 25 weapon pairs into one entry per weapon.

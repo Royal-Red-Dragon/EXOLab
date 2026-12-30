@@ -4,6 +4,40 @@ param([string]$Archive)
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $bundle = Get-Content -LiteralPath (Join-Path $root 'runtime-assets.json') -Raw | ConvertFrom-Json
+# The Scout is part of this checkout. Never take these three files from the older public release.
+foreach ($entry in $bundle.branchFiles) {
+    if ($entry.path -notmatch '^(data/9ba626afa44a3aa3\.patch_47(\.gpu_resources|\.stream)?|src/assets/scout07/Scout07_R3\.blend)$') {
+        throw "Unexpected Scout file $($entry.path)"
+    }
+    $file = Join-Path $root $entry.path
+    if ($entry.parts -and !(Test-Path -LiteralPath $file)) {
+        # Assemble beside the destination. Never replace a locally edited file.
+        $temporary = $file + '.' + [guid]::NewGuid().ToString('N') + '.tmp'
+        $output = [IO.File]::Open($temporary, 'CreateNew', 'Write', 'None')
+        try {
+            try {
+                foreach ($part in $entry.parts) {
+                    if ($part -notmatch '^src/assets/scout07/parts/[A-Za-z0-9_.]+[.][0-9]{3}$') {
+                        throw "Invalid Scout part $part"
+                    }
+                    $inputFile = [IO.File]::OpenRead((Join-Path $root $part))
+                    try { $inputFile.CopyTo($output) } finally { $inputFile.Dispose() }
+                }
+            } finally { $output.Dispose() }
+            if ((Get-FileHash -LiteralPath $temporary -Algorithm SHA256).Hash -ne $entry.sha256) {
+                throw "Check the numbered files for $($entry.path). The assembled checksum differs."
+            }
+            [IO.File]::Move($temporary, $file)
+        } finally {
+            if (Test-Path -LiteralPath $temporary) { Remove-Item -LiteralPath $temporary }
+        }
+    }
+    if (!(Test-Path -LiteralPath $file -PathType Leaf) -or
+        (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash -ne $entry.sha256) {
+        throw "Missing or changed Scout 07 file $($entry.path). Restore it from this development revision and retry."
+    }
+}
+Write-Host "Scout 07 R3 verified."
 $missing = @()
 foreach ($entry in $bundle.files) {
     if ($entry.path -notmatch '^(data|images|models|previews|sfx|sounds|textures)/[a-zA-Z0-9_./-]+$' -or $entry.path.Contains('..')) {

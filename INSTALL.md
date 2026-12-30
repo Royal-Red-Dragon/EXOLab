@@ -17,9 +17,17 @@ For the public build, the [complete v0.14.250 release](https://github.com/Royal-
    .\Restore-Assets.ps1 -Archive 'C:\Downloads\EXOLab_v0.14.250_The_Only_Good_Bug_is_a_Dead_Bug.rar'
    ```
 
-3. Once the script confirms all 253 shared files, use the assembled folder as the mod. Keep the folder structure intact. For co-op, use the same branch and revision on every machine.
+3. Once the script confirms the three Scout 07 files and all 250 shared files, use the assembled folder as the mod. Keep the folder structure intact. For co-op, use the same branch and revision on every machine.
 
-The models, sounds, textures and large game patch files are shared by both builds and stored in this repository's v0.14.250 GitHub Release. The script verifies the archive and each shared file against [runtime-assets.json](runtime-assets.json). It only fills missing files and stops on local changes. The DLL, configuration, source and reticles stay on the selected branch. For a clean switch between versions, use separate folders.
+This branch includes Scout 07 R3 and its compatible DLL. Use a fresh folder if you previously restored the older Scout. Keep all three patch_47 files together, including the empty stream. The script checks them first and never replaces them with the public model.
+
+The remaining shared models, sounds, textures and game patches come from the v0.14.250 GitHub Release. The script verifies the archive and each shared file against [runtime-assets.json](runtime-assets.json). It only fills missing files and stops on local changes. The DLL, configuration, source and reticles stay on the selected branch. For a clean switch between versions, use separate folders.
+
+## Editing the Scout
+
+Run the restore script first. It joins the [numbered parts](src/assets/scout07/parts) into the GPU resource and the editable Blender file, then checks both against SHA-256 hashes before using them. If you have edited a restored file, save your work outside the checkout before switching revisions.
+
+Open `src/assets/scout07/Scout07_R3.blend` in Blender 5.2. The scene includes packed images and 84 actions at 60 fps. Use the [animation index](src/assets/scout07/animation_index.json) and the notes in Blender to identify each clip. This file is an editing reference. Saving it does not regenerate the game patches.
 
 ## Rebuilding on Windows
 

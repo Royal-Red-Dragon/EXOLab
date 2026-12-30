@@ -1,0 +1,674 @@
+{
+  "2817261419726384309": {
+    "group": "other",
+    "duration": 4.983333110809326,
+    "index": -1,
+    "samples": 2,
+    "keys": 0,
+    "action": "C01  other  /  2817261419726384309"
+  },
+  "17834272648681711306": {
+    "group": "directional",
+    "duration": 1.6166666746139526,
+    "index": 0,
+    "samples": 98,
+    "keys": 1473,
+    "action": "01  Reverse  /  17834272648681711306"
+  },
+  "14561658985665005038": {
+    "group": "directional",
+    "duration": 1.2999999523162842,
+    "index": 1,
+    "samples": 79,
+    "keys": 1173,
+    "action": "02  Back L  /  14561658985665005038"
+  },
+  "6500908066006886201": {
+    "group": "directional",
+    "duration": 0.9833333492279053,
+    "index": 2,
+    "samples": 60,
+    "keys": 783,
+    "action": "03  Strafe L  /  6500908066006886201"
+  },
+  "5521898854560311208": {
+    "group": "directional",
+    "duration": 1.2999999523162842,
+    "index": 3,
+    "samples": 79,
+    "keys": 1178,
+    "action": "04  Forward L  /  5521898854560311208"
+  },
+  "8827909401919767796": {
+    "group": "directional",
+    "duration": 1.6166666746139526,
+    "index": 4,
+    "samples": 98,
+    "keys": 1469,
+    "action": "05  Forward  /  8827909401919767796"
+  },
+  "1547432309871286595": {
+    "group": "directional",
+    "duration": 1.2999999523162842,
+    "index": 5,
+    "samples": 79,
+    "keys": 1184,
+    "action": "06  Forward R  /  1547432309871286595"
+  },
+  "15297388137969797032": {
+    "group": "directional",
+    "duration": 0.9833333492279053,
+    "index": 6,
+    "samples": 60,
+    "keys": 785,
+    "action": "07  Strafe R  /  15297388137969797032"
+  },
+  "11147844353042325797": {
+    "group": "directional",
+    "duration": 1.2999999523162842,
+    "index": 7,
+    "samples": 79,
+    "keys": 1173,
+    "action": "08  Back R  /  11147844353042325797"
+  },
+  "7276909195713263410": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 8,
+    "samples": 98,
+    "keys": 1474,
+    "action": "B08  variant  /  7276909195713263410"
+  },
+  "7537266491153671061": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 9,
+    "samples": 79,
+    "keys": 1185,
+    "action": "B09  variant  /  7537266491153671061"
+  },
+  "15132413864709405674": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 10,
+    "samples": 59,
+    "keys": 770,
+    "action": "B10  variant  /  15132413864709405674"
+  },
+  "16304370052924663417": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 11,
+    "samples": 79,
+    "keys": 1184,
+    "action": "B11  variant  /  16304370052924663417"
+  },
+  "3664052982285788788": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 12,
+    "samples": 98,
+    "keys": 1469,
+    "action": "B12  variant  /  3664052982285788788"
+  },
+  "15460737286409523179": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 13,
+    "samples": 79,
+    "keys": 1187,
+    "action": "B13  variant  /  15460737286409523179"
+  },
+  "13956573069455654978": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 14,
+    "samples": 59,
+    "keys": 771,
+    "action": "B14  variant  /  13956573069455654978"
+  },
+  "14841074415190349903": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 15,
+    "samples": 79,
+    "keys": 1183,
+    "action": "B15  variant  /  14841074415190349903"
+  },
+  "10934486968070396502": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 16,
+    "samples": 98,
+    "keys": 1460,
+    "action": "B16  variant  /  10934486968070396502"
+  },
+  "5948186304489850430": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 17,
+    "samples": 79,
+    "keys": 1175,
+    "action": "B17  variant  /  5948186304489850430"
+  },
+  "7545173259958701310": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 18,
+    "samples": 59,
+    "keys": 767,
+    "action": "B18  variant  /  7545173259958701310"
+  },
+  "10571921968885208988": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 19,
+    "samples": 79,
+    "keys": 1183,
+    "action": "B19  variant  /  10571921968885208988"
+  },
+  "16941484984085094739": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 20,
+    "samples": 98,
+    "keys": 1468,
+    "action": "B20  variant  /  16941484984085094739"
+  },
+  "18090643011886484673": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 21,
+    "samples": 79,
+    "keys": 1181,
+    "action": "B21  variant  /  18090643011886484673"
+  },
+  "9437991441780980470": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 22,
+    "samples": 59,
+    "keys": 766,
+    "action": "B22  variant  /  9437991441780980470"
+  },
+  "6669921791426775395": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 23,
+    "samples": 79,
+    "keys": 1174,
+    "action": "B23  variant  /  6669921791426775395"
+  },
+  "9502100264584576217": {
+    "group": "other",
+    "duration": 4.983333110809326,
+    "index": -1,
+    "samples": 2,
+    "keys": 0,
+    "action": "C02  other  /  9502100264584576217"
+  },
+  "4824760829961611824": {
+    "group": "other",
+    "duration": 4.983333110809326,
+    "index": -1,
+    "samples": 2,
+    "keys": 0,
+    "action": "C03  other  /  4824760829961611824"
+  },
+  "608797270539956467": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 24,
+    "samples": 98,
+    "keys": 1473,
+    "action": "B24  variant  /  608797270539956467"
+  },
+  "16672098869943724677": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 25,
+    "samples": 98,
+    "keys": 1472,
+    "action": "B25  variant  /  16672098869943724677"
+  },
+  "16806681719369597639": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 26,
+    "samples": 79,
+    "keys": 1173,
+    "action": "B26  variant  /  16806681719369597639"
+  },
+  "15032254089306965698": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 27,
+    "samples": 79,
+    "keys": 1174,
+    "action": "B27  variant  /  15032254089306965698"
+  },
+  "15600825365774321218": {
+    "group": "variant",
+    "duration": 0.9833333492279053,
+    "index": 28,
+    "samples": 60,
+    "keys": 789,
+    "action": "B28  variant  /  15600825365774321218"
+  },
+  "740955447867320711": {
+    "group": "variant",
+    "duration": 0.9833333492279053,
+    "index": 29,
+    "samples": 60,
+    "keys": 778,
+    "action": "B29  variant  /  740955447867320711"
+  },
+  "5746652903919215738": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 30,
+    "samples": 79,
+    "keys": 1178,
+    "action": "B30  variant  /  5746652903919215738"
+  },
+  "4150027487185287956": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 31,
+    "samples": 79,
+    "keys": 1177,
+    "action": "B31  variant  /  4150027487185287956"
+  },
+  "15529749215601497720": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 32,
+    "samples": 98,
+    "keys": 1475,
+    "action": "B32  variant  /  15529749215601497720"
+  },
+  "15131949345834628667": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 33,
+    "samples": 98,
+    "keys": 1472,
+    "action": "B33  variant  /  15131949345834628667"
+  },
+  "2293214591255109610": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 34,
+    "samples": 79,
+    "keys": 1182,
+    "action": "B34  variant  /  2293214591255109610"
+  },
+  "15177999575894847774": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 35,
+    "samples": 79,
+    "keys": 1183,
+    "action": "B35  variant  /  15177999575894847774"
+  },
+  "17596707702700063466": {
+    "group": "variant",
+    "duration": 0.9833333492279053,
+    "index": 36,
+    "samples": 60,
+    "keys": 785,
+    "action": "B36  variant  /  17596707702700063466"
+  },
+  "10391407482536010500": {
+    "group": "variant",
+    "duration": 0.9833333492279053,
+    "index": 37,
+    "samples": 60,
+    "keys": 785,
+    "action": "B37  variant  /  10391407482536010500"
+  },
+  "10908222117625027542": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 38,
+    "samples": 79,
+    "keys": 1173,
+    "action": "B38  variant  /  10908222117625027542"
+  },
+  "10278941071895206901": {
+    "group": "variant",
+    "duration": 1.2999999523162842,
+    "index": 39,
+    "samples": 79,
+    "keys": 1174,
+    "action": "B39  variant  /  10278941071895206901"
+  },
+  "5096794877811574076": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 40,
+    "samples": 98,
+    "keys": 1473,
+    "action": "B40  variant  /  5096794877811574076"
+  },
+  "11807503506472912194": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 41,
+    "samples": 98,
+    "keys": 1469,
+    "action": "B41  variant  /  11807503506472912194"
+  },
+  "4390562689077510167": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 42,
+    "samples": 59,
+    "keys": 770,
+    "action": "B42  variant  /  4390562689077510167"
+  },
+  "3240318247921687561": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 43,
+    "samples": 59,
+    "keys": 770,
+    "action": "B43  variant  /  3240318247921687561"
+  },
+  "14738633142969616295": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 44,
+    "samples": 98,
+    "keys": 1473,
+    "action": "B44  variant  /  14738633142969616295"
+  },
+  "11234452282160158707": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 45,
+    "samples": 98,
+    "keys": 1471,
+    "action": "B45  variant  /  11234452282160158707"
+  },
+  "6560465322376931155": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 46,
+    "samples": 59,
+    "keys": 769,
+    "action": "B46  variant  /  6560465322376931155"
+  },
+  "8959165576731476514": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 47,
+    "samples": 59,
+    "keys": 771,
+    "action": "B47  variant  /  8959165576731476514"
+  },
+  "8482438385878511404": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 48,
+    "samples": 98,
+    "keys": 1461,
+    "action": "B48  variant  /  8482438385878511404"
+  },
+  "9497583443914773112": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 49,
+    "samples": 98,
+    "keys": 1462,
+    "action": "B49  variant  /  9497583443914773112"
+  },
+  "14092818027147378102": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 50,
+    "samples": 59,
+    "keys": 763,
+    "action": "B50  variant  /  14092818027147378102"
+  },
+  "9232514146793171838": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 51,
+    "samples": 59,
+    "keys": 766,
+    "action": "B51  variant  /  9232514146793171838"
+  },
+  "10277782193075179354": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 52,
+    "samples": 98,
+    "keys": 1466,
+    "action": "B52  variant  /  10277782193075179354"
+  },
+  "3714329155326993887": {
+    "group": "variant",
+    "duration": 1.6166666746139526,
+    "index": 53,
+    "samples": 98,
+    "keys": 1467,
+    "action": "B53  variant  /  3714329155326993887"
+  },
+  "4118030351767130680": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 54,
+    "samples": 59,
+    "keys": 763,
+    "action": "B54  variant  /  4118030351767130680"
+  },
+  "8346851192106137803": {
+    "group": "variant",
+    "duration": 0.9666666388511658,
+    "index": 55,
+    "samples": 59,
+    "keys": 763,
+    "action": "B55  variant  /  8346851192106137803"
+  },
+  "1978781174733921567": {
+    "group": "directional",
+    "duration": 0.9833333492279053,
+    "index": 56,
+    "samples": 60,
+    "keys": 915,
+    "action": "09  Pivot L  /  1978781174733921567"
+  },
+  "14998553926425258940": {
+    "group": "directional",
+    "duration": 0.9833333492279053,
+    "index": 57,
+    "samples": 60,
+    "keys": 911,
+    "action": "10  Pivot R  /  14998553926425258940"
+  },
+  "3881440262461929178": {
+    "group": "other",
+    "duration": 0.6499999761581421,
+    "index": -1,
+    "samples": 40,
+    "keys": 479,
+    "action": "C04  other  /  3881440262461929178"
+  },
+  "13659603151438525278": {
+    "group": "other",
+    "duration": 1.0,
+    "index": -1,
+    "samples": 2,
+    "keys": 35,
+    "action": "C05  other  /  13659603151438525278"
+  },
+  "12800557390246878445": {
+    "group": "other",
+    "duration": 1.9833333492279053,
+    "index": 58,
+    "samples": 120,
+    "keys": 1545,
+    "action": "B58  other  /  12800557390246878445"
+  },
+  "6076425304922893642": {
+    "group": "other",
+    "duration": 1.3333333730697632,
+    "index": 59,
+    "samples": 81,
+    "keys": 1053,
+    "action": "B59  other  /  6076425304922893642"
+  },
+  "11906357864079288624": {
+    "group": "other",
+    "duration": 1.0833333730697632,
+    "index": -1,
+    "samples": 66,
+    "keys": 801,
+    "action": "C06  other  /  11906357864079288624"
+  },
+  "18048247972699670605": {
+    "group": "other",
+    "duration": 0.9666666388511658,
+    "index": -1,
+    "samples": 59,
+    "keys": 820,
+    "action": "C07  other  /  18048247972699670605"
+  },
+  "13908106429892154134": {
+    "group": "other",
+    "duration": 1.0833333730697632,
+    "index": -1,
+    "samples": 66,
+    "keys": 802,
+    "action": "C08  other  /  13908106429892154134"
+  },
+  "6559151981762853381": {
+    "group": "other",
+    "duration": 0.9666666388511658,
+    "index": -1,
+    "samples": 2,
+    "keys": 0,
+    "action": "C09  other  /  6559151981762853381"
+  },
+  "1167395883747917583": {
+    "group": "other",
+    "duration": 0.9666666388511658,
+    "index": 60,
+    "samples": 59,
+    "keys": 782,
+    "action": "B60  other  /  1167395883747917583"
+  },
+  "1473469961770175270": {
+    "group": "other",
+    "duration": 1.6666666269302368,
+    "index": 61,
+    "samples": 101,
+    "keys": 1239,
+    "action": "B61  other  /  1473469961770175270"
+  },
+  "6528589901265171431": {
+    "group": "other",
+    "duration": 1.1666666269302368,
+    "index": 62,
+    "samples": 71,
+    "keys": 944,
+    "action": "B62  other  /  6528589901265171431"
+  },
+  "14517172739994726288": {
+    "group": "relative reaction",
+    "duration": 0.21666666865348816,
+    "index": -1,
+    "samples": 14,
+    "keys": 204,
+    "action": "C10  relative reaction  /  14517172739994726288"
+  },
+  "6258549496547621202": {
+    "group": "relative reaction",
+    "duration": 0.6333333253860474,
+    "index": -1,
+    "samples": 39,
+    "keys": 487,
+    "action": "C11  relative reaction  /  6258549496547621202"
+  },
+  "17553490642529463976": {
+    "group": "relative reaction",
+    "duration": 0.4833333194255829,
+    "index": -1,
+    "samples": 30,
+    "keys": 371,
+    "action": "C12  relative reaction  /  17553490642529463976"
+  },
+  "2214488574418543850": {
+    "group": "other",
+    "duration": 0.9833333492279053,
+    "index": 63,
+    "samples": 60,
+    "keys": 753,
+    "action": "B63  other  /  2214488574418543850"
+  },
+  "7092846003927164744": {
+    "group": "other",
+    "duration": 0.9833333492279053,
+    "index": 64,
+    "samples": 60,
+    "keys": 745,
+    "action": "B64  other  /  7092846003927164744"
+  },
+  "4177179507161678718": {
+    "group": "other",
+    "duration": 0.9833333492279053,
+    "index": 65,
+    "samples": 60,
+    "keys": 750,
+    "action": "B65  other  /  4177179507161678718"
+  },
+  "11620782270233106436": {
+    "group": "other",
+    "duration": 0.9833333492279053,
+    "index": 66,
+    "samples": 60,
+    "keys": 749,
+    "action": "B66  other  /  11620782270233106436"
+  },
+  "8003213637436879858": {
+    "group": "other",
+    "duration": 0.5666666626930237,
+    "index": 67,
+    "samples": 35,
+    "keys": 447,
+    "action": "B67  other  /  8003213637436879858"
+  },
+  "3099864913919216492": {
+    "group": "other",
+    "duration": 0.5666666626930237,
+    "index": 68,
+    "samples": 35,
+    "keys": 447,
+    "action": "B68  other  /  3099864913919216492"
+  },
+  "16401040941337373831": {
+    "group": "other",
+    "duration": 0.5666666626930237,
+    "index": 69,
+    "samples": 35,
+    "keys": 453,
+    "action": "B69  other  /  16401040941337373831"
+  },
+  "10445515783231132007": {
+    "group": "other",
+    "duration": 0.5666666626930237,
+    "index": 70,
+    "samples": 35,
+    "keys": 453,
+    "action": "B70  other  /  10445515783231132007"
+  },
+  "2588556418889434844": {
+    "group": "other",
+    "duration": 1.0,
+    "index": -1,
+    "samples": 2,
+    "keys": 60,
+    "action": "C13  other  /  2588556418889434844"
+  }
+}

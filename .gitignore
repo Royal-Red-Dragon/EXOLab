@@ -7,6 +7,11 @@ __pycache__/
 *.pyc
 .zig-cache/
 
+# Reassembled locally from versioned Scout parts
+/data/9ba626afa44a3aa3.patch_47.gpu_resources
+/src/assets/scout07/Scout07_R3.blend
+*.blend1
+
 # Restored from the pinned GitHub release
 /data/007e093ca718ca1a.patch_0
 /data/007e093ca718ca1a.patch_0.gpu_resources
@@ -102,9 +107,6 @@ __pycache__/
 /data/9ba626afa44a3aa3.patch_46
 /data/9ba626afa44a3aa3.patch_46.gpu_resources
 /data/9ba626afa44a3aa3.patch_46.stream
-/data/9ba626afa44a3aa3.patch_47
-/data/9ba626afa44a3aa3.patch_47.gpu_resources
-/data/9ba626afa44a3aa3.patch_47.stream
 /data/9ba626afa44a3aa3.patch_48
 /data/9ba626afa44a3aa3.patch_48.gpu_resources
 /data/9ba626afa44a3aa3.patch_48.stream

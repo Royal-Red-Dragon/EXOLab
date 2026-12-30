@@ -4,3 +4,6 @@
 *.rgba binary
 *.literals binary
 *.png binary
+*.blend binary
+/src/assets/scout07/parts/* binary
+/data/9ba626afa44a3aa3.patch_47* binary

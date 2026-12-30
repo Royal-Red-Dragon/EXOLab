@@ -379,18 +379,6 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "data/9ba626afa44a3aa3.patch_47",
-      "sha256": "95a476a36b8590bba00eb109dabd0fd24f30723f2ab96776942d289bfb499ce1"
-    },
-    {
-      "path": "data/9ba626afa44a3aa3.patch_47.gpu_resources",
-      "sha256": "c4f47441519def996f41c81877b77dc89baab8a55aea7007639b295ace6e6dc6"
-    },
-    {
-      "path": "data/9ba626afa44a3aa3.patch_47.stream",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
       "path": "data/9ba626afa44a3aa3.patch_48",
       "sha256": "468c099d4ee3ca97769cacc6dd6381c7654a1d96173162d8be87f4ae7b0db630"
     },
@@ -1013,6 +1001,36 @@
     {
       "path": "textures/utility_uplink_0.png",
       "sha256": "2266d4936114b3741fda0c654d98a504bb9c34e458822f09879f1504307de125"
+    }
+  ],
+  "branchFiles": [
+    {
+      "path": "data/9ba626afa44a3aa3.patch_47",
+      "sha256": "e337a5ae8149a033cfa096e3544fa6dd0c55a54974dcc3855d5477a77540d3cd"
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_47.gpu_resources",
+      "sha256": "00cea705eb992019562b7e1ac538843f36b0e62769e78d14a6c5f6310f3c644f",
+      "parts": [
+        "src/assets/scout07/parts/9ba626afa44a3aa3.patch_47.gpu_resources.001",
+        "src/assets/scout07/parts/9ba626afa44a3aa3.patch_47.gpu_resources.002",
+        "src/assets/scout07/parts/9ba626afa44a3aa3.patch_47.gpu_resources.003",
+        "src/assets/scout07/parts/9ba626afa44a3aa3.patch_47.gpu_resources.004"
+      ]
+    },
+    {
+      "path": "data/9ba626afa44a3aa3.patch_47.stream",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/assets/scout07/Scout07_R3.blend",
+      "sha256": "f95c3ab8bd1a95fbc55222ae64c975cf20ada033bbe455c216e1f860ad30a7f4",
+      "parts": [
+        "src/assets/scout07/parts/Scout07_R3.blend.001",
+        "src/assets/scout07/parts/Scout07_R3.blend.002",
+        "src/assets/scout07/parts/Scout07_R3.blend.003",
+        "src/assets/scout07/parts/Scout07_R3.blend.004"
+      ]
     }
   ]
 }

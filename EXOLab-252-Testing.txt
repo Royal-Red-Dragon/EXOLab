@@ -1,7 +1,14 @@
 EXOLab 0.14.252   |   Host tuning and paired weapons test build
 Requires a full 0.14.250 installation and HellForge SDK 20, game build 25480438.
-Close the game. Back up the current mod and extract this overlay into the
-EXOLab folder containing mechlab.dll. Use the same version on all peers.
+Close the game. Use a clean development checkout and follow INSTALL.md.
+Use the same version on all peers.
+
+SCOUT 07 R3
+Check the raised stance, knee guards, pilot clearance and boarding direction.
+Walk, sprint and aim on flat and sloped ground. Check foot placement, step
+compression, idle balance, camera clearance and hit zones. Verify the same
+motions as an observer and check that the Assault and vanilla frames are
+unchanged. Roll back the DLL and three patch_47 files together.
 
 CONTROLLER
 Use one XInput controller or a controller exposed as XInput by Steam Input.
