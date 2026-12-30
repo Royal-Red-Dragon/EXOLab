@@ -1,0 +1,6 @@
+*.dll binary
+*.glb binary
+*.bnk binary
+*.rgba binary
+*.literals binary
+*.png binary
