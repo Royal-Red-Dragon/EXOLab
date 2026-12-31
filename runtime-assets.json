@@ -1006,7 +1006,7 @@
   "branchFiles": [
     {
       "path": "data/9ba626afa44a3aa3.patch_47",
-      "sha256": "e337a5ae8149a033cfa096e3544fa6dd0c55a54974dcc3855d5477a77540d3cd"
+      "sha256": "392a08cf483499b053c528a23db34135f6b2a2c801c2be2db7cb868afb83ae08"
     },
     {
       "path": "data/9ba626afa44a3aa3.patch_47.gpu_resources",
@@ -1023,13 +1023,14 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "src/assets/scout07/Scout07_R3.blend",
-      "sha256": "f95c3ab8bd1a95fbc55222ae64c975cf20ada033bbe455c216e1f860ad30a7f4",
+      "path": "src/assets/scout07/Scout07_R5.blend",
+      "sha256": "87a1167b50c6e423865fc6c5269a4f8790cde3c8038e33839973e740300394fa",
       "parts": [
-        "src/assets/scout07/parts/Scout07_R3.blend.001",
-        "src/assets/scout07/parts/Scout07_R3.blend.002",
-        "src/assets/scout07/parts/Scout07_R3.blend.003",
-        "src/assets/scout07/parts/Scout07_R3.blend.004"
+        "src/assets/scout07/parts/Scout07_R5.blend.001",
+        "src/assets/scout07/parts/Scout07_R5.blend.002",
+        "src/assets/scout07/parts/Scout07_R5.blend.003",
+        "src/assets/scout07/parts/Scout07_R5.blend.004",
+        "src/assets/scout07/parts/Scout07_R5.blend.005"
       ]
     }
   ]

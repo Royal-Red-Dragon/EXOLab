@@ -10,8 +10,8 @@
 #include "../frames/sprint_ramp.h"
 #include <stdint.h>
 
-#define NM_WALK (4.0f/1.5f) /* proposed 7.5 m/s walk */
-#define NM_SPRINT (4.0f/2.5f) /* proposed 12.5 m/s sprint */
+#define NM_WALK 4.f /* Patriot 5 m/s */
+#define NM_SPRINT (4.0f/2.5f) /* base 12.5 m/s sprint */
 #define NM_SPRINT_RAMP_SECONDS .45f
 #define NM_SPRINT_DECEL_SECONDS .22f
 #define NM_DEFAULT (4.0f/1.5f)
@@ -33,6 +33,7 @@ typedef struct NmState {
 } NmState;
 static NmState nm_states[NR_MAX];
 static int nm_current=-1;
+#include "stride_switch.h"
 static uint32_t nm_last_unit,nm_last_entity;
 static float nm_heartbeat_age=10.0f; /* game thread only */
 static uint32_t nm_input_seq,nm_seen_seq;
@@ -227,7 +228,7 @@ static int nm_slot(uint32_t entity,uint32_t unit) {
 static float nm_gait_target(const NmState* s){
  float walk=s->walk_divisor>0.f?s->walk_divisor:NM_WALK;
  float sprint=s->sprint_divisor>0.f?s->sprint_divisor:NM_SPRINT;
- return exolab_sprint_divisor(walk,sprint,s->sprint_progress);
+ return exolab_sc8_divisor(exolab_sprint_divisor(walk,sprint,s->sprint_progress),s->sprint_progress>0.f && exolab_sc8_running(s->unit));
 }
 static int nm_gait_matches(float a,float b){
  float difference=a-b;
@@ -247,16 +248,18 @@ static void nm_write(HfMod* mod,NmState* s,uint32_t mode) {
  if(!nm_gait_matches(current,target)){
   nm_set(s->unit,s->variable_index,target);s->writes++;nm_writes++;
  }
+ 
  s->gait_divisor=target;
  s->mode=mode;
 }
 
-int exolab_scout_crew_gait(uint32_t unit,float *gait,float *walk){
+int exolab_scout_crew_gait(uint32_t unit,float *gait,float *walk,float *mix){
  if(!unit || nm_current<0 || nm_current>=NR_MAX)return 0;
  const NmState *s=&nm_states[nm_current];
  if(s->unit!=unit || !s->initialized || s->blocked || s->variable_index!=EXOLAB_GAIT_INDEX ||
     s->sprint_progress<=0.f || s->gait_divisor<=0.f)return 0;
- *gait=s->gait_divisor;
+ *mix=exolab_stride(s->sprint_progress);
+ *gait=exolab_sprint_divisor(s->walk_divisor>0.f?s->walk_divisor:NM_WALK,s->sprint_divisor>0.f?s->sprint_divisor:NM_SPRINT,s->sprint_progress);
  *walk=s->walk_divisor>0.f?s->walk_divisor:NM_WALK;
  return 1;
 }
@@ -268,6 +271,7 @@ static void nm_reset_gait(HfMod* mod,NmState* s){
 static void nm_tick(HfMod* mod,float dt,void* user) {
  (void)user;
  if(dt<=0||dt>.3f)return;
+ sc8_report(mod);
  nm_check_game_menu(mod);
  /* Lost Lua heartbeat fails closed to walking; no stale keyboard input. */
  uint32_t seq=__atomic_load_n(&nm_input_seq,__ATOMIC_ACQUIRE);
@@ -282,6 +286,7 @@ static void nm_tick(HfMod* mod,float dt,void* user) {
    NmState* former=&nm_states[nm_current];
    if(former->initialized && former->sprint_progress>0.f)nm_reset_gait(mod,former);
   }
+  exolab_sc8_request(0,0,0.f);
   nm_current=idx;nm_last_unit=ss_unit;nm_last_entity=ss_active_entity;
   if(idx>=0){
    NmState* s=&nm_states[idx];
@@ -306,7 +311,7 @@ static void nm_tick(HfMod* mod,float dt,void* user) {
   }
   nm_switch_hud(mod,0);
  }else if(sc_ml_last_unit)sc_ml_clear_pilot();
- if(!s->initialized||s->blocked){nm_publish(ss_unit,s,0);nm_auto_hud(mod,dt);return;}
+ if(!s->initialized||s->blocked){exolab_sc8_request(0,0,0.f);nm_publish(ss_unit,s,0);nm_auto_hud(mod,dt);return;}
  if(!nm_find||!nm_get||!nm_set){
   if(using_ml)sc_ml_set_input(s->entity,s->unit,keys,0,nm_in_flight[idx],nm_jet_burning[idx]);
   nm_publish(ss_unit,s,0);nm_auto_hud(mod,dt);return;
@@ -320,6 +325,8 @@ static void nm_tick(HfMod* mod,float dt,void* user) {
    int index=nm_find(s->unit,EXOLAB_GAIT_VARIABLE);
    if(index==EXOLAB_GAIT_INDEX){
     s->variable_index=index;
+
+    HF_API(mod)->log(mod,"EXOLAB SCOUT R8: walking graph on entry unit=%u",s->unit);
     nm_log_code=0;
     HF_API(mod)->log(mod,"SCOUT" " NATIVE GAIT: entity=%u unit=%u index=%d",
      s->entity,s->unit,index);
@@ -363,7 +370,7 @@ static void nm_tick(HfMod* mod,float dt,void* user) {
          (!s->overheated || (ml_before.flags&ML_FLAG_OVERHEAT_OVERRIDE)))
   s->sprint_progress=exolab_sprint_progress(previous,-dt,NM_SPRINT_DECEL_SECONDS);
  else s->sprint_progress=0.f;
- if(s->sprint_progress!=previous || mode!=s->mode)nm_write(mod,s,mode);
+ if(s->sprint_progress!=previous || mode!=s->mode || !nm_gait_matches(s->gait_divisor,nm_gait_target(s)))nm_write(mod,s,mode);
  else if(s->read_timer>=.75f){s->read_timer=0;
   float actual=nm_get(s->unit,s->variable_index);nm_reads++;s->reads++;
   if(!nm_expected_for(s,actual)){
@@ -402,11 +409,13 @@ static void nm_tick(HfMod* mod,float dt,void* user) {
   nm_reset_gait(mod,s);
   HF_API(mod)->log(mod,"EXOLAB SCOUT REACTOR: HEAT CRITICAL entity=%u unit=%u",s->entity,s->unit);
  }
+ exolab_sc8_request(0,s->unit,exolab_stride(s->sprint_progress));
  nm_publish(ss_unit,s,heating);nm_auto_hud(mod,dt);
 }
 /* The registry and stamina slots are mission-scoped: never retain dead entities. */
 static void nm_mission_end(HfMod* mod,const HfStateEvent* event,void* user) {
  (void)event;(void)user;
+ for(unsigned i=0;i<4;i++){exolab_sc8_request(i,0,0.f);__atomic_store_n(sc8_active+i,0,__ATOMIC_RELEASE);}
  sc_ml_mission_end();
  nm_switch_hud(mod,0);
  nm_current=-1;nm_last_unit=0;nm_last_entity=0;

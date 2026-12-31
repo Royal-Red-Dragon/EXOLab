@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
-RUNTIME_TESTS = {"runtime", "dual_frame_runtime", "passive_runtime", "scout_resource", "hud_heat_latch", "reactor_runtime"}
+RUNTIME_TESTS = {"runtime", "dual_frame_runtime", "passive_runtime", "scout_resource", "hud_heat_latch", "reactor_runtime", "scout_stride"}
 
 
 def check_release_format(root):

@@ -7,7 +7,7 @@ With a diverse selection of components, weapons, and even Exos, Helldivers can t
 
 **DEVELOPMENT BUILD - v0.14.252**
 
-Follow the [installation instructions](INSTALL.md) to assemble the Scout 07 R3 files and restore the shared assets before launching HellForge.
+Follow the [installation instructions](INSTALL.md) to assemble the Scout 07 R8 files and restore the shared assets before launching HellForge.
 
 **REQUIREMENTS:**
 - HellForge 0.5.0
@@ -72,6 +72,9 @@ Default controls are:
 	- Reworked the Scout Frame with a slimmer reconnaissance chassis and new leg animations.
 		- Corrected boarding orientation, walking movement, and idle balance. Removed the duplicate knee guards.
 		- Raised the standing pose by 64 cm, added lift and compression to each step, and lowered the pilot another 2 cm.
+		- Adjusted the Scout's cockpit view and pilot position.
+		- Scout 07 R8 uses separate walking and sprinting animations. Base walking speed is 5 m/s and sprint speed is 12.5 m/s.
+		- Lengthened the sprint stride by 46% and adjusted step timing to match ground speed.
 	- Added controller support for the EXOLab terminals, loadout naming, and Exosuit functions.
 	- Added the Equipment Editor to the EXOLab Settings menu.
 		- Combined the left and right variants of all 25 weapon pairs into one entry per weapon.
@@ -193,6 +196,8 @@ Default controls are:
 
 
 **KNOWN ISSUES:**
+
+- Scout 07 R8 is a development test. Earlier sprint builds could crash on boarding. Test boarding and sprint transitions solo before using R8 in co-op. See [the test checklist](EXOLab-252-Testing.txt).
 
 - After a mid-mission join or host migration, some equipment changes may require a return to the ship and a fresh deployment.
 

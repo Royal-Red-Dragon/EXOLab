@@ -413,7 +413,8 @@ static void ml_coop_crew_receive(HfMod *mod,const HfMessageEvent *event){
  const HfApi *api=HF_API(mod);
  if(msg.kind!=ML_COOP_CREW_MESSAGE || msg.network>=0x7fffu || !api->entity_of_network ||
     (msg.pose.flags&~(ML_CREW_HORN|ML_CREW_CHIN|ML_CREW_SHOT|ML_CREW_GAIT|
-                     ML_CREW_GLADIUS_LEFT|ML_CREW_GLADIUS_RIGHT)) ||
+                     ML_CREW_GLADIUS_LEFT|ML_CREW_GLADIUS_RIGHT|ML_CREW_STRIDE_MASK)) ||
+    ((msg.pose.flags&ML_CREW_STRIDE_MASK) && !(msg.pose.flags&ML_CREW_GAIT)) ||
     ((msg.pose.flags&ML_CREW_GAIT) &&
      !(msg.pose.gait>=.5f && msg.pose.gait<=10.f && msg.pose.walk_gait>=.5f && msg.pose.walk_gait<=10.f)) ||
     !(msg.pose.yaw>=-1.58f && msg.pose.yaw<=1.58f && msg.pose.pitch>=-.97f && msg.pose.pitch<=.71f))return;
@@ -696,7 +697,7 @@ static void ml_coop_crew_send(HfMod *mod,MlCrewPose pose,float dt){
   pose=(MlCrewPose){0};
  }
  if(dt>0.f && dt<=1.f)delay-=dt;
- if(delay>0.f && (last_flags&~ML_CREW_SHOT)==(pose.flags&~ML_CREW_SHOT) &&
+ if(delay>0.f && (last_flags&~(ML_CREW_SHOT|ML_CREW_STRIDE_MASK))==(pose.flags&~(ML_CREW_SHOT|ML_CREW_STRIDE_MASK)) &&
     last_network==network && last_shots==pose.shots)return;
  const MlCrewMessage msg={ML_COOP_CREW_MESSAGE,network,pose};
  if(api->send(mod,HF_TO_ALL,&msg,sizeof msg))return;

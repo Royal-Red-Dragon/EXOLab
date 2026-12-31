@@ -25,7 +25,7 @@ static void exolab_animation_functions(HfMod *mod,HfFn_UnitAnimationGetVariable 
 /* exolab_walk_divisor, appended to the three private chassis graphs. */
 #define EXOLAB_GAIT_VARIABLE UINT32_C(0x17282815)
 #define EXOLAB_GAIT_INDEX 7
-
+#include "frames/sprint_ramp.h"
 static HfFn_UnitAnimationFindVariable exolab_animation_find(HfMod *mod) {
     HfFn_UnitAnimationFindVariable find=hf_fn_UnitAnimationFindVariable(mod);
     if(find)return find;

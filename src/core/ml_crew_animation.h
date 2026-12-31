@@ -3,9 +3,11 @@
 
 #include "../animation_lookup.h"
 
-int exolab_scout_crew_gait(uint32_t unit,float *gait,float *walk);
+int exolab_scout_crew_gait(uint32_t unit,float *gait,float *walk,float *mix);
 int exolab_assault_crew_gait(uint32_t unit,float *gait,float *walk);
 
+void exolab_sc8_request(unsigned,uint32_t,float);
+int exolab_sc8_running(uint32_t);
 static const uint32_t ml_crew_rotor_flags[2]={ML_CREW_GLADIUS_LEFT,ML_CREW_GLADIUS_RIGHT};
 static struct MlCrewAnimation {
  uint32_t entity,unit;
@@ -22,8 +24,10 @@ static void ml_crew_animation_pose(uint32_t unit,MlCrewPose *pose){
      !__atomic_load_n(&ml_guillotine_blocked,__ATOMIC_ACQUIRE))
    pose->flags|=ml_crew_rotor_flags[side];
  }
- if(exolab_scout_crew_gait(unit,&pose->gait,&pose->walk_gait) ||
-    exolab_assault_crew_gait(unit,&pose->gait,&pose->walk_gait))
+ float mix=0.f;
+ if(exolab_scout_crew_gait(unit,&pose->gait,&pose->walk_gait,&mix))
+  pose->flags|=ML_CREW_GAIT|((uint32_t)(mix*255.f+.5f)<<8);
+ else if(exolab_assault_crew_gait(unit,&pose->gait,&pose->walk_gait))
   pose->flags|=ML_CREW_GAIT;
 }
 
@@ -37,9 +41,10 @@ static void ml_crew_animation_gait(HfMod *mod,struct MlCrewAnimation *display,co
  if(!get || !set || !find || find(display->unit,EXOLAB_GAIT_VARIABLE)!=EXOLAB_GAIT_INDEX)return;
  const float current=get(display->unit,EXOLAB_GAIT_INDEX);
  if(!(current>=.5f && current<=10.f))return;
- const float target=sprinting?pose->gait:display->walk;
+ const float target=sprinting?exolab_sc8_divisor(pose->gait,exolab_sc8_running(display->unit)):display->walk;
  if(current!=target && (sprinting || current==display->gait))
   set(display->unit,EXOLAB_GAIT_INDEX,target);
+
  display->gait=sprinting?target:0.f;
  display->walk=sprinting?pose->walk_gait:0.f;
 }
@@ -59,6 +64,11 @@ static void ml_crew_animation_tick(HfMod *mod,uint32_t local_unit,float dt){
     ml_crew_animation_gait(mod,display,&(MlCrewPose){0});
    *display=(struct MlCrewAnimation){0};
   }
+  unsigned weight=(pose.flags&ML_CREW_STRIDE_MASK)>>8;
+  MlTurretEntity scout;
+  int eligible=remote && unit!=local_unit && weight && (pose.flags&ML_CREW_GAIT) &&
+     ml_turret_describe(mod,lookup,entity,&scout) && scout.unit==unit && exolab_chassis_frame(scout.resource)==1u;
+  exolab_sc8_request(i+1,eligible?unit:0,weight/255.f);
   if(!remote || unit==local_unit)continue;
   if(!(pose.flags&(ML_CREW_GAIT|ML_CREW_GLADIUS_LEFT|ML_CREW_GLADIUS_RIGHT)) &&
      !display->unit)continue;

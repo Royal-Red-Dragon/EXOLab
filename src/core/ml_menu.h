@@ -329,7 +329,7 @@ static void ui_stats_frame(const HfDraw*d,const HfInput*in,float x,float y,float
  cy=ui_stats_row(d,a,cy,ww,"Constitution",constitution,(float)(int)(constitution*hull_balance.integrity+.5f),0,1,"HP",ready,!!(fs->external&MLX_CONSTITUTION));
  cy=ui_stats_row(d,a,cy,ww,"Main armor",armor,(float)hull_balance.armor,0,1,"class",ready,!!(fs->external&MLX_ARMOR));
  cy=ui_stats_row(d,a,cy,ww,"Turning",fs->turning,fs->turning*power.turn*e.turn_mul,1,1,"deg/s",ready&&fs->turning>0,!!(fs->external&MLX_TURNING));
- float walk=assault?ML_ASSAULT_WALK_SPEED_MPS:soldier?5.f:7.5f;
+ float walk=assault?ML_ASSAULT_WALK_SPEED_MPS:5.f;
  cy=ui_stats_row(d,a,cy,ww,"Walk speed (est.)",walk,exolab_gait_speed(walk*e.walk_mul),2,1,"m/s",1,0);
  float sprint=assault?ML_ASSAULT_SPRINT_SPEED_MPS:soldier?10.f:12.5f;
  cy=ui_stats_row(d,a,cy,ww,"Sprint speed (est.)",sprint,exolab_gait_speed(sprint*e.sprint_mul),2,1,"m/s",1,0);

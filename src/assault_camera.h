@@ -10,7 +10,7 @@ static const unsigned ac_fields[]={0x24,0x28,0x2c,0x34,0x38,0x3c,0x5c,0x60,0x64}
 /* Each authored optics node is a child of cockpit. These are its local
    Y/Z coordinates, in Scout, Patriot, Assault order. */
 static const float ac_optic_cockpit_offsets[][2]={
- {1.23857790f,.92071500f},
+ {1.4963f,1.2061f} /* Scout 07 cockpit-local optic, centered. */,
  {1.20564079f,.43168378f},
  {2.44989061f,-.49064660f}
 };

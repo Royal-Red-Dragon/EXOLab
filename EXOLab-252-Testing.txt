@@ -3,12 +3,18 @@ Requires a full 0.14.250 installation and HellForge SDK 20, game build 25480438.
 Close the game. Use a clean development checkout and follow INSTALL.md.
 Use the same version on all peers.
 
-SCOUT 07 R3
-Check the raised stance, knee guards, pilot clearance and boarding direction.
-Walk, sprint and aim on flat and sloped ground. Check foot placement, step
-compression, idle balance, camera clearance and hit zones. Verify the same
-motions as an observer and check that the Assault and vanilla frames are
-unchanged. Roll back the DLL and three patch_47 files together.
+SCOUT 07 R8
+Start solo with HELLCAT and Bingus Shared Loader. Board without touching
+sprint. Wait five seconds, walk and turn, then hold forward and sprint.
+Release sprint while walking. Repeat and check aim, knee guards, foot timing
+and the cockpit view on slopes. Test omni sprint and dismount during sprint.
+Check the same motions as an observer with matching builds.
+
+Look for mods/somethinglurks/exolab/scout_stride_r8 in the Bingus log.
+Check EXOLAB SCOUT R8 in the EXOLab log for controller readiness, walk on
+entry, sprint activation, then walk restoration. If a crash occurs, keep
+the session logs and note whether you were boarding, walking or sprinting.
+Restore the previous DLL and all three matching patch_47 files together.
 
 CONTROLLER
 Use one XInput controller or a controller exposed as XInput by Steam Input.

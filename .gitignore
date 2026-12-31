@@ -9,7 +9,7 @@ __pycache__/
 
 # Reassembled locally from versioned Scout parts
 /data/9ba626afa44a3aa3.patch_47.gpu_resources
-/src/assets/scout07/Scout07_R3.blend
+/src/assets/scout07/Scout07_R5.blend
 *.blend1
 
 # Restored from the pinned GitHub release
